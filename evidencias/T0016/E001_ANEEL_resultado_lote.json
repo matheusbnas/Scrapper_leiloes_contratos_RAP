@@ -1,0 +1,284 @@
+﻿{
+    "capturado_em":  "2026-11-17T15:18:20.2336101-03:00",
+    "fonte_resultado":  "ANEEL - Dados Abertos, resultado de leilões (CKAN datastore)",
+    "url_resultado":  "https://dadosabertos.aneel.gov.br/api/3/action/datastore_search?resource_id=453cb742-8089-4c16-aaf2-42088b5553dc\u0026filters=%7B%22NumLoteLeilao%22%3A17%2C%22NumLeilao%22%3A%22013%2F2015-2%C2%BA%22%7D\u0026limit=1",
+    "http_status_resultado":  200,
+    "resposta_resultado":  {
+                               "help":  "https://dadosabertos.aneel.gov.br/api/3/action/help_show?name=datastore_search",
+                               "success":  true,
+                               "result":  {
+                                              "filters":  {
+                                                              "NumLoteLeilao":  17,
+                                                              "NumLeilao":  "013/2015-2º"
+                                                          },
+                                              "include_next_page":  false,
+                                              "include_total":  true,
+                                              "limit":  1,
+                                              "records_format":  "objects",
+                                              "resource_id":  "453cb742-8089-4c16-aaf2-42088b5553dc",
+                                              "filterops":  {
+                                                                "op":  "$and",
+                                                                "field":  null,
+                                                                "value":  [
+                                                                              {
+                                                                                  "op":  "eq",
+                                                                                  "field":  "NumLoteLeilao",
+                                                                                  "value":  17
+                                                                              },
+                                                                              {
+                                                                                  "op":  "eq",
+                                                                                  "field":  "NumLeilao",
+                                                                                  "value":  "013/2015-2º"
+                                                                              }
+                                                                          ]
+                                                            },
+                                              "records":  [
+                                                              {
+                                                                  "_id":  305,
+                                                                  "AnoLeilao":  2016,
+                                                                  "DatLeilao":  "2016-10-28T00:00:00.000",
+                                                                  "NumLeilao":  "013/2015-2º",
+                                                                  "NumLoteLeilao":  17,
+                                                                  "NomEmpreendimento":  "LT Bom Jesus da Lapa2 - Janaúba3 500 kV, C1, 304 km-_x000D_ LT Janaúba3 – Pirapora2 500 kV, C1, 238 km-_x000D_ SE Janaúba3 500 kV, novo pátio 500 kV.",
+                                                                  "SigUFPrincipal":  "BA/MG",
+                                                                  "QtdPrazoConstrucaoMeses":  60,
+                                                                  "MdaExtensaoLinhaTransmissaoKm":  "542,00",
+                                                                  "MdaSubEstacoesMVA":  "0,00",
+                                                                  "VlrInvestimentoPrevisto":  "959604000,00",
+                                                                  "VlrRAPEditalLeilao":  "200856670,00",
+                                                                  "NomVencedorLeilao":  "TAESA - TRANSMISSORA ALIANÇA DE ENERGIA ELÉTRICA S.A.",
+                                                                  "VlrRAPVencedorLeilao":  "174624789,00",
+                                                                  "PctDesagio":  "0,13",
+                                                                  "DatGeracaoConjuntoDados":  "2026-11-01T00:00:00.000"
+                                                              }
+                                                          ],
+                                              "fields":  [
+                                                             {
+                                                                 "id":  "_id",
+                                                                 "type":  "int"
+                                                             },
+                                                             {
+                                                                 "id":  "AnoLeilao",
+                                                                 "type":  "numeric",
+                                                                 "info":  {
+                                                                              "type_override":  "numeric"
+                                                                          }
+                                                             },
+                                                             {
+                                                                 "id":  "DatLeilao",
+                                                                 "type":  "timestamp",
+                                                                 "info":  {
+                                                                              "type_override":  "timestamp"
+                                                                          }
+                                                             },
+                                                             {
+                                                                 "id":  "NumLeilao",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "NumLoteLeilao",
+                                                                 "type":  "numeric",
+                                                                 "info":  {
+                                                                              "type_override":  "numeric"
+                                                                          }
+                                                             },
+                                                             {
+                                                                 "id":  "NomEmpreendimento",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "SigUFPrincipal",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "QtdPrazoConstrucaoMeses",
+                                                                 "type":  "numeric",
+                                                                 "info":  {
+                                                                              "type_override":  "numeric"
+                                                                          }
+                                                             },
+                                                             {
+                                                                 "id":  "MdaExtensaoLinhaTransmissaoKm",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "MdaSubEstacoesMVA",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "VlrInvestimentoPrevisto",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "VlrRAPEditalLeilao",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "NomVencedorLeilao",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "VlrRAPVencedorLeilao",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "PctDesagio",
+                                                                 "type":  "text"
+                                                             },
+                                                             {
+                                                                 "id":  "DatGeracaoConjuntoDados",
+                                                                 "type":  "timestamp",
+                                                                 "info":  {
+                                                                              "type_override":  "timestamp"
+                                                                          }
+                                                             }
+                                                         ],
+                                              "total":  1
+                                          }
+                           },
+    "url_sessao":  "https://leilao.aneel.gov.br/api/LeilaoFinalizados/DadosLeilao",
+    "http_status_sessao":  200,
+    "sessao":  {
+                   "codigo":  [
+                                  "4/2026",
+                                  "1/2026",
+                                  "4/2025",
+                                  "2/2024",
+                                  "1/2024",
+                                  "2/2023",
+                                  "1/2023",
+                                  "2/2022",
+                                  "1/2022",
+                                  "2/2021",
+                                  "1/2021",
+                                  "1/2020",
+                                  "I.2019",
+                                  "XIII.18",
+                                  "VI.2018",
+                                  "VI.2017",
+                                  "V.2017",
+                                  "IV",
+                                  "ii.2016",
+                                  "i.2016",
+                                  "V.2015",
+                                  "iv.2015",
+                                  "iii.2015",
+                                  "ii.2015",
+                                  "vii.2014",
+                                  "i.2014",
+                                  "002/2014",
+                                  "011/2013",
+                                  "013/2013",
+                                  "007/2013",
+                                  "002/2013",
+                                  "001/2013",
+                                  "007/2012",
+                                  "005/2012",
+                                  "003/2012",
+                                  "002/2012",
+                                  "006/2011",
+                                  "004/2011",
+                                  "001/2011",
+                                  "008/2010",
+                                  "006/2010",
+                                  "001/2010",
+                                  "005/2009",
+                                  "001/2009"
+                              ],
+                   "titulo":  [
+                                  "Leilão ANEEL nº 4/2026 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL 1/2026         - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 4/2025 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2024 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2024 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2023 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2023 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2022 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2022 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2021 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2021 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2020 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2019 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 4/2018 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2018 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2017 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2017 - LICITAÇÃO PARA A CONCESSÃO DE USINAS HIDRELÉTRICAS",
+                                  "Leilão ANEEL nº 5/2016 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 13/2015-2 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 13/2015-1 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 12/2015 - LICITAÇÃO PARA A CONCESSÃO DE USINAS HIDRELÉTRICAS",
+                                  "Leilão ANEEL nº 5/2015 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2015 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 7/2015 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 7/2014 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2014 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2014 - LICITAÇÃO PARA A CONCESSÃO DE USINA HIDRELÉTRICA",
+                                  "Leilão ANEEL nº 11/2013 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 13/2013 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 7/2013 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2013 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2013 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 7/2012 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 5/2012 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 3/2012 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 2/2012 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 6/2011 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 4/2011 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2011 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 8/2010 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 6/2010 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2010 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 5/2009 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA",
+                                  "Leilão ANEEL nº 1/2009 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA"
+                              ],
+                   "data":  [
+                                "2026-10-30T00:00:00",
+                                "2026-03-27T10:00:00",
+                                "2025-10-30T16:18:55.127",
+                                "2024-09-27T10:15:00",
+                                "2024-03-28T00:00:00",
+                                "2023-12-15T00:00:00",
+                                "2023-06-30T00:00:00",
+                                "2022-12-16T00:00:00",
+                                "2022-06-30T00:00:00",
+                                "2021-12-17T00:00:00",
+                                "2021-06-30T00:00:00",
+                                "2020-12-17T00:00:00",
+                                "2019-12-18T00:00:00",
+                                "2018-12-20T00:00:00",
+                                "2018-06-28T00:00:00",
+                                "2017-12-15T00:00:00",
+                                "2017-09-27T00:00:00",
+                                "2017-04-24T00:00:00",
+                                "2016-10-28T00:00:00",
+                                "2016-04-13T00:00:00",
+                                "2015-11-24T00:00:00",
+                                "2015-11-18T00:00:00",
+                                "2015-08-26T00:00:00",
+                                "2015-07-17T00:00:00",
+                                "2015-01-09T00:00:00",
+                                "2014-05-09T00:00:00",
+                                "2014-03-28T00:00:00",
+                                "2014-02-07T00:00:00",
+                                "2013-12-13T00:00:00",
+                                "2013-11-14T00:00:00",
+                                "2013-07-12T00:00:00",
+                                "2013-05-10T00:00:00",
+                                "2012-12-19T00:00:00",
+                                "2012-06-06T00:00:00",
+                                "2012-04-20T00:00:00",
+                                "2012-03-09T00:00:00",
+                                "2011-12-16T00:00:00",
+                                "2011-09-02T00:00:00",
+                                "2011-06-10T00:00:00",
+                                "2010-12-09T00:00:00",
+                                "2010-09-03T00:00:00",
+                                "2010-06-11T00:00:00",
+                                "2009-11-27T00:00:00",
+                                "2009-05-08T00:00:00"
+                            ],
+                   "xml_lote_codigo":  "17",
+                   "descricao_lote":  "Linhas de transmissão e Subestação no Piauí ",
+                   "xml_oficial":  "\u003c?xml version=\"1.0\" encoding=\"UTF-8\"?\u003e\n\u003cLEILAO CODIGOLEILAO=\"VI.2018\" CODIGOLICITACAO=\"02/2018\" DATAHORALEILAO=\"2018-06-28 09:00:00\" DESCLEILAO=\"ANEEL 02/2018 - LICITAÇÃO PARA A CONCESSÃO DE TRANSMISSÃO DE ENERGIA ELÉTRICA.\" PERCENTUALCORTE=\"5.000000\" QTDDECIMAL=\"2\" TIPOOPERACAO=\"D\"\u003e\u003cTODOSLOTES\u003e\u003cLOTE ABERTURA=\"2018-06-28 16:20:02\" CODLOTE=\"01\" DESCLOTE=\"Linha de Transmissão e Subestação em Santa Catarina \" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 16:20:10\" VALORCORTE=\"40142855.550000\" VALORLEILAO=\"114664010.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 16:21:53\" CODLOTE=\"02\" DESCLOTE=\"Linha de Transmissão, Subestação e Trechos de LT no Rio de Janeiro\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 16:35:59\" VALORCORTE=\"15671250.000000\" VALORLEILAO=\"31055370.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 16:37:10\" CODLOTE=\"03\" DESCLOTE=\"Linhas de Transmissão, Subestações e Trechos de LT no Ceará e no Rio Grande do Norte\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 16:50:56\" VALORCORTE=\"89302500.000000\" VALORLEILAO=\"205139050.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 16:52:04\" CODLOTE=\"04\" DESCLOTE=\"Linha de Transmissão, Subestação e Trechos de LT na Paraíba\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 17:15:09\" VALORCORTE=\"27657000.000000\" VALORLEILAO=\"60002250.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 17:16:06\" CODLOTE=\"05\" DESCLOTE=\"Subestação e Trechos de LT na Bahia\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 17:39:04\" VALORCORTE=\"6090000.000000\" VALORLEILAO=\"10544350.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 17:40:19\" CODLOTE=\"06\" DESCLOTE=\"Subestação e Trechos de LT na Bahia\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 17:47:56\" VALORCORTE=\"11445000.000000\" VALORLEILAO=\"17427700.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 17:48:57\" CODLOTE=\"07\" DESCLOTE=\"Linhas de transmissão na Bahia e em Sergipe\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 18:00:08\" VALORCORTE=\"55135500.000000\" VALORLEILAO=\"133273890.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 18:01:43\" CODLOTE=\"08\" DESCLOTE=\"Subestação e Trechos de LT em Alagoas\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 18:12:12\" VALORCORTE=\"8400000.000000\" VALORLEILAO=\"12314890.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 18:28:01\" CODLOTE=\"10\" DESCLOTE=\"Subestação e Trechos de LT em São Paulo\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 18:40:00\" VALORCORTE=\"10620156.750000\" VALORLEILAO=\"38794920.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 18:40:29\" CODLOTE=\"11\" DESCLOTE=\"Subestação em Tocantins\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 18:53:13\" VALORCORTE=\"7560000.000000\" VALORLEILAO=\"19669790.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 18:54:12\" CODLOTE=\"12\" DESCLOTE=\"Linha de transmissão, Subestações e Trechos de LT em Goiás\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 19:08:23\" VALORCORTE=\"26586000.000000\" VALORLEILAO=\"52337940.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 19:08:55\" CODLOTE=\"13\" DESCLOTE=\"Subestação e Trechos de LT em Goiás\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 19:26:59\" VALORCORTE=\"5237400.920000\" VALORLEILAO=\"11050500.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 19:27:20\" CODLOTE=\"14\" DESCLOTE=\"Subestação e Trechos de LT no Rio Grande do Sul\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 19:39:03\" VALORCORTE=\"5470155.700000\" VALORLEILAO=\"9829570.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 19:39:21\" CODLOTE=\"15\" DESCLOTE=\"Linha de transmissão no Pará\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 19:56:37\" VALORCORTE=\"64711500.000000\" VALORLEILAO=\"91197290.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 19:57:05\" CODLOTE=\"16\" DESCLOTE=\"Linha de transmissão no Piauí e no Maranhão\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 20:07:17\" VALORCORTE=\"6090000.000000\" VALORLEILAO=\"10610860.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 20:07:44\" CODLOTE=\"17\" DESCLOTE=\"Linhas de transmissão e Subestação no Piauí \" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 20:20:36\" VALORCORTE=\"9817500.000000\" VALORLEILAO=\"19229680.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 20:21:29\" CODLOTE=\"18\" DESCLOTE=\"Linha de transmissão no Maranhão\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 20:29:13\" VALORCORTE=\"8190000.000000\" VALORLEILAO=\"10213310.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 20:29:22\" CODLOTE=\"19\" DESCLOTE=\"Linhas de transmissão e Subestações no Pará\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 20:54:58\" VALORCORTE=\"36454950.000000\" VALORLEILAO=\"78284220.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 20:55:14\" CODLOTE=\"20\" DESCLOTE=\"Linhas de transmissão e Subestações em Minas Gerais\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 21:07:48\" VALORCORTE=\"33001500.000000\" VALORLEILAO=\"65591510.000000\"/\u003e\u003cLOTE ABERTURA=\"2018-06-28 18:19:58\" CODLOTE=\"9\" DESCLOTE=\"Subestação e Trechos de LT no Ceará\" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 18:27:14\" VALORCORTE=\"8279250.000000\" VALORLEILAO=\"16693350.000000\"/\u003e\u003c/TODOSLOTES\u003e\u003cLOTEATUAL\u003e\u003cLOTE ABERTURA=\"2018-06-28 16:20:02\" CODLOTE=\"01\" DESCLOTE=\"Linha de Transmissão e Subestação em Santa Catarina \" DESCRICAOVALORMAXIMORESERVA=\"\" FASELOTE=\"E\" FECHAMENTO=\"2018-06-28 16:20:10\" VALORCORTE=\"40142855.550000\" VALORLEILAO=\"114664010.000000\"/\u003e\u003cMENSAGEM DESCMENSAGEM=\"07. Lote encerrado\"/\u003e\u003cVENCEDOR NOMECORRETORA=\"CM CAPITAL MARKETS CCTVM LTDA\" PERCENTUAL=\"66.650000\" PROPONENTE=\"CONSÓRCIO COLUMBIA\" VALORLANCE=\"38231291.000000\"/\u003e\u003cTODOSLANCES\u003e\u003cLANCE CODCORRETORA=\"88\" CODPROPONENTE=\"547\" DATALANCE=\"2018-06-28 16:15:45.000\" PERCENTUAL=\"66.650000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"38231291.000000\"/\u003e\u003cLANCE CODCORRETORA=\"3155\" CODPROPONENTE=\"540\" DATALANCE=\"2018-06-28 16:17:27.000\" PERCENTUAL=\"61.300000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"44370000.000000\"/\u003e\u003cLANCE CODCORRETORA=\"129\" CODPROPONENTE=\"563\" DATALANCE=\"2018-06-28 16:20:08.000\" PERCENTUAL=\"56.700000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"49649000.000000\"/\u003e\u003cLANCE CODCORRETORA=\"173\" CODPROPONENTE=\"421\" DATALANCE=\"2018-06-28 16:16:30.000\" PERCENTUAL=\"39.820000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"69000000.000000\"/\u003e\u003cLANCE CODCORRETORA=\"74\" CODPROPONENTE=\"130\" DATALANCE=\"2018-06-28 16:14:04.000\" PERCENTUAL=\"33.470000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"76281000.000000\"/\u003e\u003cLANCE CODCORRETORA=\"120\" CODPROPONENTE=\"609\" DATALANCE=\"2018-06-28 16:11:22.000\" PERCENTUAL=\"30.020000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"80240000.000000\"/\u003e\u003cLANCE CODCORRETORA=\"262\" CODPROPONENTE=\"617\" DATALANCE=\"2018-06-28 16:09:50.000\" PERCENTUAL=\"25.500000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"85420000.000000\"/\u003e\u003cLANCE CODCORRETORA=\"10\" CODPROPONENTE=\"624\" DATALANCE=\"2018-06-28 16:12:49.000\" PERCENTUAL=\"22.490000\" STATUSLANCE=\"A\" TIPO=\"E\" VALORLANCE=\"88864607.800000\"/\u003e\u003c/TODOSLANCES\u003e\u003cTODOSPARTICIPANTES\u003e\u003cPARTICIPANTE CODCORRETORA=\"147\" CODPROPONENTE=\"607\" NOMECOMPLETOCORRETORA=\"ATIVA INVESTIMENTOS S.A. CTCV\" NOMECORRETORA=\"ATIVA INVESTIMENTOS S.A. CTCV\" NOMEPROPONENTE=\"ARGO ENERGIA EMPREENDIMENTOS E PARTICIPAÇÕES S.A.\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"120\" CODPROPONENTE=\"609\" NOMECOMPLETOCORRETORA=\"BRASIL PLURAL CCTVM S/A\" NOMECORRETORA=\"BRASIL PLURAL CCTVM S/A\" NOMEPROPONENTE=\"CONSÓRCIO ALIANÇA II\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"88\" CODPROPONENTE=\"547\" NOMECOMPLETOCORRETORA=\"CM CAPITAL MARKETS CCTVM LTDA\" NOMECORRETORA=\"CM CAPITAL MARKETS CCTVM LTDA\" NOMEPROPONENTE=\"CONSÓRCIO COLUMBIA\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"58\" CODPROPONENTE=\"611\" NOMECOMPLETOCORRETORA=\"SOCOPA SOCIEDADE CORRETORA PAULISTA S/A.\" NOMECORRETORA=\"SOCOPA SC PAULISTA S.A.\" NOMEPROPONENTE=\"CONSÓRCIO CONCESSIONÁRIA FLORIPA NORTE\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"3570\" CODPROPONENTE=\"613\" NOMECOMPLETOCORRETORA=\"SLW CVC LTDA\" NOMECORRETORA=\"SLW CVC LTDA\" NOMEPROPONENTE=\"CONSÓRCIO ENTRE SERRAS\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"262\" CODPROPONENTE=\"617\" NOMECOMPLETOCORRETORA=\"MIRAE ASSET WEALTH MANAGEMENT (BRASIL) CCTVM LTDA\" NOMECORRETORA=\"MIRAE ASSET WEALTH MANAGEMENT\" NOMEPROPONENTE=\"CONSÓRCIO OLYMPUS V\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"129\" CODPROPONENTE=\"563\" NOMECOMPLETOCORRETORA=\"PLANNER CORRETORA DE VALORES S.A.\" NOMECORRETORA=\"PLANNER CV S.A\" NOMEPROPONENTE=\"CONSÓRCIO OMNIUM ENERGY\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"74\" CODPROPONENTE=\"130\" NOMECOMPLETOCORRETORA=\"COINVALORES CCVM LTDA\" NOMECORRETORA=\"COINVALORES CCVM LTDA.\" NOMEPROPONENTE=\"NEOENERGIA S.A.\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"10\" CODPROPONENTE=\"624\" NOMECOMPLETOCORRETORA=\"SPINELLI S/A C.V.M.C.\" NOMECORRETORA=\"SPINELLI S.A. CVMC\" NOMEPROPONENTE=\"SPE SANTA MARIA TRANSMISSORA DE ENERGIA S.A.\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"173\" CODPROPONENTE=\"421\" NOMECOMPLETOCORRETORA=\"GENIAL INVESTIMENTOS CORRETORA DE VALORES MOBILIÁRIOS S.A.\" NOMECORRETORA=\"GENIAL INVESTIMENTOS CVM S.A.\" NOMEPROPONENTE=\"STATE GRID BRAZIL HOLDING S.A.\"/\u003e\u003cPARTICIPANTE CODCORRETORA=\"3155\" CODPROPONENTE=\"540\" NOMECOMPLETOCORRETORA=\"TERRA INVESTIMENTOS DTVM LTDA\" NOMECORRETORA=\"TERRA INVESTIMENTOS DTVM LTDA\" NOMEPROPONENTE=\"STERLITE POWER GRID VENTURES LIMITED\"/\u003e\u003c/TODOSPARTICIPANTES\u003e\u003c/LOTEATUAL\u003e\u003c/LEILAO\u003e"
+               }
+}
