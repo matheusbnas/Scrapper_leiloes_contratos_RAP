@@ -1,0 +1,47 @@
+﻿{
+    "capturado_em":  "2026-11-17T16:35:20.6067025-03:00",
+    "fonte":  "ANEEL - API de documentos do edital",
+    "url":  "https://leilao.aneel.gov.br/api/Edital/ListaEditais?AnoEdital=2026\u0026TipoRamo=1",
+    "http_status":  200,
+    "edital":  {
+                   "titulo":  [
+                                  "Leilão 4/2026-ANEEL",
+                                  "Leilão 1/2026-ANEEL"
+                              ],
+                   "num_edital":  [
+                                      "004",
+                                      "001"
+                                  ],
+                   "ano":  [
+                               "2026",
+                               "2026"
+                           ]
+               },
+    "documentos":  [
+                       {
+                           "IdMidia":  8786,
+                           "TituloDocumento":  "Resultados da Segunda Sessão do Leilão nº 1/2026, realizada em 03/07/2026",
+                           "TituloObservacao":  null,
+                           "NomeArquivo":  "RESULTADOS LT 1-2026_2a Etapa_03_07_2026.pdf",
+                           "NumPosicao":  6,
+                           "url":  "https://leilao.aneel.gov.br/api/EditalDocumento/DownloadMidia?id=8786"
+                       },
+                       {
+                           "IdMidia":  8896,
+                           "TituloDocumento":  "Aviso de Homologação e Adjudicação - Publicado em 13/08/2026",
+                           "TituloObservacao":  "- Segunda Etapa",
+                           "NomeArquivo":  "Aviso_LT_1-2026_segunda-etapa.pdf",
+                           "NumPosicao":  9,
+                           "url":  "https://leilao.aneel.gov.br/api/EditalDocumento/DownloadMidia?id=8896"
+                       },
+                       {
+                           "IdMidia":  7649,
+                           "TituloDocumento":  "ANEXO 1-09 – Minuta do Contrato de Concessão de Transmissão",
+                           "TituloObservacao":  null,
+                           "NomeArquivo":  "Anexo_1-09.pdf",
+                           "NumPosicao":  12,
+                           "url":  "https://leilao.aneel.gov.br/api/EditalDocumento/DownloadMidia?id=7649"
+                       }
+                   ],
+    "nota":  "A listagem mostra resultados, avisos e/ou minutas; ausência de contrato assinado na lista consultada não prova que não tenha sido assinado."
+}
