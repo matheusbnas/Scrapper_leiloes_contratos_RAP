@@ -1,0 +1,1282 @@
+[
+  {
+    "tarefa": "T0369",
+    "objeto": "TSBE - Transmissora Sul Brasileira de Energia S A",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:69",
+        "nome": "LT 230 kV Povo Novo - Quinta, C1",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:410",
+        "nome": "LT 525 kV Salto Santiago - Itá, C2",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:927",
+        "nome": "LT 230 kV Camaquã 3 - Povo Novo, C1",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1589",
+        "nome": "LT 525 kV Itá - Nova Santa Rita, C2",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1760",
+        "nome": "LT 230 kV Camaquã 3 - Nova Santa Rita, C1",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:77",
+        "nome": "SE Camaquã 3",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:69",
+        "nome": "LT 230 kV Povo Novo - Quinta, C1",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:410",
+        "nome": "LT 525 kV Salto Santiago - Itá, C2",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:927",
+        "nome": "LT 230 kV Camaquã 3 - Povo Novo, C1",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1589",
+        "nome": "LT 525 kV Itá - Nova Santa Rita, C2",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1760",
+        "nome": "LT 230 kV Camaquã 3 - Nova Santa Rita, C1",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:77",
+        "nome": "SE Camaquã 3",
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "001/2011",
+        "titular_cnpj": "13289882000107",
+        "titular_sigla_aneel": "TESB",
+        "concessionaria_lista_aneel": "TESB - TRANSMISSORA DE ENERGIA SUL BRASIL S.A.",
+        "empreendimento": "SE Viamão 3 230/69 kV 3x83 MVA SE Porto Alegre 12 230/69 kV 2x83 MVA SE Restinga 230/69 kV 2x83 MVA SE Candelária 2 - 230/69kV 2x83MVA LT 230kV Viamão 3 - Restinga, CS LT 230kV Restinga - Porto Alegre 13 LT 230kV Campo Bom - Taquara - CS LT 230kV Porto Alegre 8 - Porto Alegre 9 LT 230kV Porto Alegre 9 - Nova Santa Rita",
+        "siget_linha": 145
+      }
+    ]
+  },
+  {
+    "tarefa": "T0389",
+    "objeto": "PTE - Paranaíba Trasnmissora de Energia S.A",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:378",
+        "nome": "LT 500 kV Barreiras II - Rio das Éguas, C1",
+        "concessionaria_epe": "PTE - Paranaíba Trasnmissora de Energia S.A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:378",
+        "nome": "LT 500 kV Barreiras II - Rio das Éguas, C1",
+        "concessionaria_epe": "PTE - Paranaíba Trasnmissora de Energia S.A",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "007/2013",
+        "titular_cnpj": "17553029000101",
+        "titular_sigla_aneel": "PARANAÍBA",
+        "concessionaria_lista_aneel": "PARANAÍBA - PARANAIBA TRANSMISSORA DE ENERGIA S.A.",
+        "empreendimento": "LT 500 kV Barreiras II - Rio das Éguas LT 500 kV Rio das Éguas - Luziânia LT 500 kV Luziânia - Pirapora 2",
+        "siget_linha": 181
+      },
+      {
+        "contrato": "010/2023",
+        "titular_cnpj": "36920154000149",
+        "titular_sigla_aneel": "ASA BRANCA",
+        "concessionaria_lista_aneel": "ASA BRANCA - ASA BRANCA TRANSMISSORA DE ENERGIA S.A.",
+        "empreendimento": "LT 500 kV Morro do Chapéu II - Poções III C2, CS; LT 500 kV Poções III - Medeiros Neto II C2, CS; LT 500 kV Medeiros Neto II - João Neiva 2 C2, CS; LT 500 kV João Neiva 2 - Viana 2, C2",
+        "siget_linha": 366
+      }
+    ]
+  },
+  {
+    "tarefa": "T0398",
+    "objeto": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:664",
+        "nome": "LT 230 kV Ponta Grossa - Ponta Grossa Norte, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:684",
+        "nome": "LT 230 kV Guarapuava Oeste - Irati Norte, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1209",
+        "nome": "LT 230 kV Irati Norte - Ponta Grossa, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1227",
+        "nome": "LT 230 kV Areia - Guarapuava Oeste, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1736",
+        "nome": "LT 230 kV Apucarana - Londrina Sul, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1865",
+        "nome": "LT 230 kV Londrina (ESUL) - Londrina Sul, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:664",
+        "nome": "LT 230 kV Ponta Grossa - Ponta Grossa Norte, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:684",
+        "nome": "LT 230 kV Guarapuava Oeste - Irati Norte, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1209",
+        "nome": "LT 230 kV Irati Norte - Ponta Grossa, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1227",
+        "nome": "LT 230 kV Areia - Guarapuava Oeste, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1736",
+        "nome": "LT 230 kV Apucarana - Londrina Sul, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1865",
+        "nome": "LT 230 kV Londrina (ESUL) - Londrina Sul, C1",
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": []
+  },
+  {
+    "tarefa": "T0423",
+    "objeto": "ATE II - ATE II TRANSMISSORA DE ENERGIA S.A",
+    "ativos": [
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:377",
+        "nome": "SE Ribeiro Gonçalves",
+        "concessionaria_epe": "ATE II - ATE II TRANSMISSORA DE ENERGIA S.A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:377",
+        "nome": "SE Ribeiro Gonçalves",
+        "concessionaria_epe": "ATE II - ATE II TRANSMISSORA DE ENERGIA S.A",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": []
+  },
+  {
+    "tarefa": "T0429",
+    "objeto": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:911",
+        "nome": "LT 525 kV Curitiba - Bateias, C2",
+        "concessionaria_epe": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1783",
+        "nome": "LT 230 kV Canoinhas - São Mateus do Sul, C2",
+        "concessionaria_epe": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:911",
+        "nome": "LT 525 kV Curitiba - Bateias, C2",
+        "concessionaria_epe": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1783",
+        "nome": "LT 230 kV Canoinhas - São Mateus do Sul, C2",
+        "concessionaria_epe": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "008/2013",
+        "titular_cnpj": "18314074000168",
+        "titular_sigla_aneel": "SJT/SÃO JOÃO",
+        "concessionaria_lista_aneel": "SJT/SÃO JOÃO - SAO JOAO TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "LT 500 kV Gilbués II - São João do Piauí",
+        "siget_linha": 182
+      },
+      {
+        "contrato": "006/2011",
+        "titular_cnpj": "13279118000142",
+        "titular_sigla_aneel": "SLTE",
+        "concessionaria_lista_aneel": "SLTE - SETE LAGOAS TRANSMISSORA DE ENERGIA S.A.",
+        "empreendimento": "SE Sete Lagoas 4 Seccionamento da LT Neves 1 - Três Marias, CS",
+        "siget_linha": 142
+      },
+      {
+        "contrato": "008/2007",
+        "titular_cnpj": "07114999000149",
+        "titular_sigla_aneel": "EVOLTZ IV",
+        "concessionaria_lista_aneel": "EVOLTZ IV - EVOLTZ IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "empreendimento": "LT Bateias - Curitiba - C2 - 525kV LT Canoinhas - São Mateus - C2 - 230kV",
+        "siget_linha": 6
+      }
+    ]
+  },
+  {
+    "tarefa": "T0437",
+    "objeto": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:1675",
+        "nome": "LT 525 kV Marmeleiro 2 - Santa Vitória do Palmar, C1",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1995",
+        "nome": "LT 525 kV Marmeleiro 2 - Povo Novo, C1",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:266",
+        "nome": "SE Marmeleiro 2",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:365",
+        "nome": "SE Povo Novo",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:400",
+        "nome": "SE Santa Vitoria do Palmar 2",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1675",
+        "nome": "LT 525 kV Marmeleiro 2 - Santa Vitória do Palmar, C1",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1995",
+        "nome": "LT 525 kV Marmeleiro 2 - Povo Novo, C1",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:266",
+        "nome": "SE Marmeleiro 2",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:365",
+        "nome": "SE Povo Novo",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:400",
+        "nome": "SE Santa Vitoria do Palmar 2",
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": []
+  },
+  {
+    "tarefa": "T0441",
+    "objeto": "CPFL TRA MORRO AGUDO - CPFL TRANSMISSÃO MORRO AGUDO SA",
+    "ativos": [
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:285",
+        "nome": "SE Morro Agudo",
+        "concessionaria_epe": "CPFL TRA MORRO AGUDO - CPFL TRANSMISSÃO MORRO AGUDO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:285",
+        "nome": "SE Morro Agudo",
+        "concessionaria_epe": "CPFL TRA MORRO AGUDO - CPFL TRANSMISSÃO MORRO AGUDO SA",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "055/2001",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "siget_linha": 58
+      },
+      {
+        "contrato": "006/2015",
+        "titular_cnpj": "21986001000127",
+        "titular_sigla_aneel": "MORRO AGUDO",
+        "concessionaria_lista_aneel": "MORRO AGUDO - CPFL TRANSMISSAO DE ENERGIA MORRO AGUDO LTDA.",
+        "empreendimento": "SE 500/138 kV Morro Agudo (nova) - (6+1R) x 133 MVA",
+        "siget_linha": 203
+      },
+      {
+        "contrato": "004/2021",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "SE 230/138 kV Cachoeirinha 3; Trechos de LT em 230 kV entre a SE Cachoeirinha 3 e a LT Gravataí 2 - Canoas 2 - C1; Trechos de LT em 230 kV entre a SE Cachoeirinha 3 e a LT Gravataí 2 - Cidade Industrial - C2; Trechos de LT em 138 kV entre a SE Cachoeirinha 3 e a LT 138 kV Taquara - Cachoeirinha 1, C1; Trechos de LT em 138 kV entre a SE Cachoeirinha 3 e a LT 138 kV Canoas 3 - Cachoeirinha 1, C1.",
+        "siget_linha": 334
+      },
+      {
+        "contrato": "080/2002",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "LT Presidente Médici - Pelotas 3",
+        "siget_linha": 46
+      },
+      {
+        "contrato": "003/2026",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "- LT 230 kV Ivoti 2 - São Sebastião do Caí 2, C1, CS; - LT 230 kV Caxias - São Sebastião do Caí 2, C1, CS; - LT 230 kV Sarandi - Maringá, C1 e C3, CD; - SE 525/138 kV Erechim 3; - SE 230/69 kV Boa Vista do Buricá 2; - SE 230/138 kV São Sebastião do Caí 2; - SE 230/138 kV Ivoti 2; - Trechos de LT 525 kV entre a SE Erechim 3 e a LT 525 kV Itá - Caxias Norte C1; - Trechos de LT 230 kV entre a SE Boa Vista do Buricá 2 e a LT 230 kV Guarita - Santa Rosa C1; - Trechos de LT 230 kV entre a SE",
+        "siget_linha": 395
+      },
+      {
+        "contrato": "005/2019",
+        "titular_cnpj": "33062635000172",
+        "titular_sigla_aneel": "CPFL SUL I",
+        "concessionaria_lista_aneel": "CPFL SUL I - CPFL TRANSMISSÃO DE ENERGIA SUL I LTDA.",
+        "empreendimento": "- LT 230 kV Itá - Pinhalzinho 2, CD, C1 e C2, com 2 x 105 km; - LT 230 kV Itá - Xanxerê, CD, C1 e C2, com 2 x 55 km; - SE 525/230 kV Itá - novo pátio em 230kV e transformação (6+1R) x 224 MVA.",
+        "siget_linha": 312
+      }
+    ]
+  },
+  {
+    "tarefa": "T0442",
+    "objeto": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:383",
+        "nome": "LT 230 kV Ceará-Mirim II - Extremoz II, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:512",
+        "nome": "LT 500 kV Ceará Mirim II - João Câmara III, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:928",
+        "nome": "LT 500 kV Campina Grande III - Ceará Mirim II, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1745",
+        "nome": "LT 230 kV Campina Grande II - Campina Grande III, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:78",
+        "nome": "SE Campina Grande III",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:106",
+        "nome": "SE Ceará Mirim II",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:226",
+        "nome": "SE João Camara III",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:383",
+        "nome": "LT 230 kV Ceará-Mirim II - Extremoz II, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:512",
+        "nome": "LT 500 kV Ceará Mirim II - João Câmara III, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:928",
+        "nome": "LT 500 kV Campina Grande III - Ceará Mirim II, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1745",
+        "nome": "LT 230 kV Campina Grande II - Campina Grande III, C1",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:78",
+        "nome": "SE Campina Grande III",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:106",
+        "nome": "SE Ceará Mirim II",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:226",
+        "nome": "SE João Camara III",
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "006/2007",
+        "titular_cnpj": "08600252000163",
+        "titular_sigla_aneel": "ETES",
+        "concessionaria_lista_aneel": "ETES - EMPRESA DE TRANSMISSAO DO ESPIRITO SANTO S.A. - ETES",
+        "empreendimento": "LT Mascarenhas - Verona SE Verona 230/138 kV",
+        "siget_linha": 8
+      },
+      {
+        "contrato": "013/2016",
+        "titular_cnpj": "25224629000146",
+        "titular_sigla_aneel": "ETAP",
+        "concessionaria_lista_aneel": "ETAP - ETAP EMPRESA TRANSMISSORA AGRESTE POTIGUAR S.A.",
+        "empreendimento": "LT 230 kV João Câmara II - João Câmara III, circuito duplo",
+        "siget_linha": 221
+      }
+    ]
+  },
+  {
+    "tarefa": "T0443",
+    "objeto": "GELG Geração e Transmissão S/A - CELG GT",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:1190",
+        "nome": "LT 230 kV Paranaíba - Itumbiara, C2",
+        "concessionaria_epe": "GELG Geração e Transmissão S/A - CELG GT",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1190",
+        "nome": "LT 230 kV Paranaíba - Itumbiara, C2",
+        "concessionaria_epe": "GELG Geração e Transmissão S/A - CELG GT",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "006/1997",
+        "titular_cnpj": "06981176000158",
+        "titular_sigla_aneel": "CEMIG-GT",
+        "concessionaria_lista_aneel": "CEMIG-GT - CEMIG Geração e Transmissão S.A.",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "siget_linha": 68
+      },
+      {
+        "contrato": "079/2000",
+        "titular_cnpj": "06981176000158",
+        "titular_sigla_aneel": "CEMIG-GT",
+        "concessionaria_lista_aneel": "CEMIG-GT - CEMIG Geração e Transmissão S.A.",
+        "empreendimento": "SE Itajubá",
+        "siget_linha": 66
+      }
+    ]
+  },
+  {
+    "tarefa": "T0448",
+    "objeto": "CPFL PIRACICABA - CPFL TRANSMISSÃO PIRACICABA SA",
+    "ativos": [
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:667",
+        "nome": "SE Piracicaba",
+        "concessionaria_epe": "CPFL PIRACICABA - CPFL TRANSMISSÃO PIRACICABA SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:667",
+        "nome": "SE Piracicaba",
+        "concessionaria_epe": "CPFL PIRACICABA - CPFL TRANSMISSÃO PIRACICABA SA",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "055/2001",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "siget_linha": 58
+      },
+      {
+        "contrato": "003/2013",
+        "titular_cnpj": "17079395000162",
+        "titular_sigla_aneel": "PIRACICABA",
+        "concessionaria_lista_aneel": "PIRACICABA - CPFL TRANSMISSAO DE ENERGIA PIRACICABA LTDA.",
+        "empreendimento": "SE 440/138/13,8 kV Piracicaba, (6+1R) x 133 MVA",
+        "siget_linha": 180
+      },
+      {
+        "contrato": "004/2021",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "SE 230/138 kV Cachoeirinha 3; Trechos de LT em 230 kV entre a SE Cachoeirinha 3 e a LT Gravataí 2 - Canoas 2 - C1; Trechos de LT em 230 kV entre a SE Cachoeirinha 3 e a LT Gravataí 2 - Cidade Industrial - C2; Trechos de LT em 138 kV entre a SE Cachoeirinha 3 e a LT 138 kV Taquara - Cachoeirinha 1, C1; Trechos de LT em 138 kV entre a SE Cachoeirinha 3 e a LT 138 kV Canoas 3 - Cachoeirinha 1, C1.",
+        "siget_linha": 334
+      },
+      {
+        "contrato": "080/2002",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "LT Presidente Médici - Pelotas 3",
+        "siget_linha": 46
+      },
+      {
+        "contrato": "003/2026",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "- LT 230 kV Ivoti 2 - São Sebastião do Caí 2, C1, CS; - LT 230 kV Caxias - São Sebastião do Caí 2, C1, CS; - LT 230 kV Sarandi - Maringá, C1 e C3, CD; - SE 525/138 kV Erechim 3; - SE 230/69 kV Boa Vista do Buricá 2; - SE 230/138 kV São Sebastião do Caí 2; - SE 230/138 kV Ivoti 2; - Trechos de LT 525 kV entre a SE Erechim 3 e a LT 525 kV Itá - Caxias Norte C1; - Trechos de LT 230 kV entre a SE Boa Vista do Buricá 2 e a LT 230 kV Guarita - Santa Rosa C1; - Trechos de LT 230 kV entre a SE",
+        "siget_linha": 395
+      },
+      {
+        "contrato": "005/2019",
+        "titular_cnpj": "33062635000172",
+        "titular_sigla_aneel": "CPFL SUL I",
+        "concessionaria_lista_aneel": "CPFL SUL I - CPFL TRANSMISSÃO DE ENERGIA SUL I LTDA.",
+        "empreendimento": "- LT 230 kV Itá - Pinhalzinho 2, CD, C1 e C2, com 2 x 105 km; - LT 230 kV Itá - Xanxerê, CD, C1 e C2, com 2 x 55 km; - SE 525/230 kV Itá - novo pátio em 230kV e transformação (6+1R) x 224 MVA.",
+        "siget_linha": 312
+      }
+    ]
+  },
+  {
+    "tarefa": "T0455",
+    "objeto": "MGE TRA - MGE TRANSMISSO SA",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:535",
+        "nome": "LT 345 kV Viana - Viana 2, C1",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:821",
+        "nome": "LT 500 kV Mesquita - Mutum, C1",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1330",
+        "nome": "LT 345 kV Viana - Viana 2, C2",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1794",
+        "nome": "LT 500 kV Mutum - Viana 2, C1",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:469",
+        "nome": "SE Viana 2",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:535",
+        "nome": "LT 345 kV Viana - Viana 2, C1",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:821",
+        "nome": "LT 500 kV Mesquita - Mutum, C1",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1330",
+        "nome": "LT 345 kV Viana - Viana 2, C2",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1794",
+        "nome": "LT 500 kV Mutum - Viana 2, C1",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:469",
+        "nome": "SE Viana 2",
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "008/2010",
+        "titular_cnpj": "11638929000167",
+        "titular_sigla_aneel": "MGE",
+        "concessionaria_lista_aneel": "MGE - MGE TRANSMISSAO S.A.",
+        "empreendimento": "LT Mesquita - Viana 2 - 500 kV LT Viana 2 - Viana - 345 kV SE Viana 2 - 500/345 kV",
+        "siget_linha": 125
+      },
+      {
+        "contrato": "055/2001",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "siget_linha": 58
+      },
+      {
+        "contrato": "004/2021",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "SE 230/138 kV Cachoeirinha 3; Trechos de LT em 230 kV entre a SE Cachoeirinha 3 e a LT Gravataí 2 - Canoas 2 - C1; Trechos de LT em 230 kV entre a SE Cachoeirinha 3 e a LT Gravataí 2 - Cidade Industrial - C2; Trechos de LT em 138 kV entre a SE Cachoeirinha 3 e a LT 138 kV Taquara - Cachoeirinha 1, C1; Trechos de LT em 138 kV entre a SE Cachoeirinha 3 e a LT 138 kV Canoas 3 - Cachoeirinha 1, C1.",
+        "siget_linha": 334
+      },
+      {
+        "contrato": "080/2002",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "LT Presidente Médici - Pelotas 3",
+        "siget_linha": 46
+      },
+      {
+        "contrato": "003/2026",
+        "titular_cnpj": "92715812000131",
+        "titular_sigla_aneel": "CPFL Transmissão",
+        "concessionaria_lista_aneel": "CPFL Transmissão - CPFL TRANSMISSAO S.A.",
+        "empreendimento": "- LT 230 kV Ivoti 2 - São Sebastião do Caí 2, C1, CS; - LT 230 kV Caxias - São Sebastião do Caí 2, C1, CS; - LT 230 kV Sarandi - Maringá, C1 e C3, CD; - SE 525/138 kV Erechim 3; - SE 230/69 kV Boa Vista do Buricá 2; - SE 230/138 kV São Sebastião do Caí 2; - SE 230/138 kV Ivoti 2; - Trechos de LT 525 kV entre a SE Erechim 3 e a LT 525 kV Itá - Caxias Norte C1; - Trechos de LT 230 kV entre a SE Boa Vista do Buricá 2 e a LT 230 kV Guarita - Santa Rosa C1; - Trechos de LT 230 kV entre a SE",
+        "siget_linha": 395
+      }
+    ]
+  },
+  {
+    "tarefa": "T0456",
+    "objeto": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:415",
+        "nome": "LT 500 kV Paranatinga - Sinop, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:655",
+        "nome": "LT 500 kV Cláudia - Paranaíta, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:943",
+        "nome": "LT 500 kV Paranatinga - Ribeirãozinho, C2",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1191",
+        "nome": "LT 500 kV Sinop - Cláudia, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1206",
+        "nome": "LT 500 kV Cláudia - Paranatinga, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1680",
+        "nome": "LT 500 kV Paranatinga - Ribeirãozinho, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1833",
+        "nome": "LT 500 kV Cláudia - Paranaíta, C2",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:115",
+        "nome": "SE Cláudia",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:318",
+        "nome": "SE Paranaíta",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:319",
+        "nome": "SE Paranatinga",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:415",
+        "nome": "LT 500 kV Paranatinga - Sinop, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:655",
+        "nome": "LT 500 kV Cláudia - Paranaíta, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:943",
+        "nome": "LT 500 kV Paranatinga - Ribeirãozinho, C2",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1191",
+        "nome": "LT 500 kV Sinop - Cláudia, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1206",
+        "nome": "LT 500 kV Cláudia - Paranatinga, C1",
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "002/2006",
+        "titular_cnpj": "07799081000180",
+        "titular_sigla_aneel": "INTESA",
+        "concessionaria_lista_aneel": "INTESA - INTEGRACAO TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "Interligação Norte-Sul III (Trecho 2) LT Colinas - Miracema 500kV LT Miracema - Gurupi 500kV LT Gurupi - Peixe Nova 500kV LT Peixe Nova - Serra da Mesa II 500kV SE Peixe Nova SE Serra da Mesa II",
+        "siget_linha": 18
+      },
+      {
+        "contrato": "012/2012",
+        "titular_cnpj": "15286382000139",
+        "titular_sigla_aneel": "TP NORTE",
+        "concessionaria_lista_aneel": "TP NORTE - MATRINCHÃ TRANSMISSORA DE ENERGIA (TP NORTE) S.A.",
+        "empreendimento": "SE Paranaíta 500 kV LT Paranaíta - Cláudia, CD, 500 kV SE Cláudia 500 kV LT Cláudia - Paranatinga, CD, 500 kV SE Paranatinga 500 kV LT Paranatinga - Ribeirãozinho, CD, 500 kV",
+        "siget_linha": 168
+      }
+    ]
+  },
+  {
+    "tarefa": "T0460",
+    "objeto": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:444",
+        "nome": "LT 230 kV Itaguaçu - Barra dos Coqueiros, C1",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:741",
+        "nome": "LT 500 kV São Simão - Itaguaçu, C1",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:564",
+        "nome": "SE Barra dos Coqueiros",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:566",
+        "nome": "SE Itaguaçu",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:444",
+        "nome": "LT 230 kV Itaguaçu - Barra dos Coqueiros, C1",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:741",
+        "nome": "LT 500 kV São Simão - Itaguaçu, C1",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:564",
+        "nome": "SE Barra dos Coqueiros",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:566",
+        "nome": "SE Itaguaçu",
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "011/2026",
+        "titular_cnpj": "65898270000107",
+        "titular_sigla_aneel": "COLIBRI SUL",
+        "concessionaria_lista_aneel": "COLIBRI SUL - COLIBRI SUL TRANSMISSORA DE ENERGIA LTDA.",
+        "empreendimento": "- LT 230 kV Ponta Grossa - Canoinhas C1, CS",
+        "siget_linha": 403
+      },
+      {
+        "contrato": "019/2008",
+        "titular_cnpj": "10242700000146",
+        "titular_sigla_aneel": "COQUEIROS",
+        "concessionaria_lista_aneel": "COQUEIROS - COQUEIROS TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "LT 500 kV São Simão - Itaguaçu C1, LT 500 kV Itaguaçu - Barra dos Coqueiros 230 kV C1, SE Itaguaçu, SE Barra dos Coqueiros 230 kV e instalações associadas na SE São Simão.",
+        "siget_linha": 84
+      },
+      {
+        "contrato": "015/2026",
+        "titular_cnpj": "66221889000145",
+        "titular_sigla_aneel": "COLIBRI D",
+        "concessionaria_lista_aneel": "COLIBRI D - COLIBRI D TRANSMISSORA DE ENERGIA LTDA.",
+        "empreendimento": "SE 500 kV Açú III - Compensação Síncrona",
+        "siget_linha": 409
+      },
+      {
+        "contrato": "003/2024",
+        "titular_cnpj": "10242700000146",
+        "titular_sigla_aneel": "COQUEIROS",
+        "concessionaria_lista_aneel": "COQUEIROS - COQUEIROS TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "LT 500 kV Marimbondo 2-Campinas, C1, CS.",
+        "siget_linha": 374
+      }
+    ]
+  },
+  {
+    "tarefa": "T0492",
+    "objeto": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:299",
+        "nome": "LT 500 kV Cachoeira Paulista - Estreito, C2",
+        "concessionaria_epe": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1240",
+        "nome": "LT 500 kV Cachoeira Paulista - Estreito, C1",
+        "concessionaria_epe": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:299",
+        "nome": "LT 500 kV Cachoeira Paulista - Estreito, C2",
+        "concessionaria_epe": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1240",
+        "nome": "LT 500 kV Cachoeira Paulista - Estreito, C1",
+        "concessionaria_epe": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "063/2001",
+        "titular_cnpj": "07779299000173",
+        "titular_sigla_aneel": "EDP GOIÁS",
+        "concessionaria_lista_aneel": "EDP GOIÁS - EDP TRANSMISSAO GOIAS SA",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "siget_linha": 51
+      },
+      {
+        "contrato": "003/2015",
+        "titular_cnpj": "07779299000173",
+        "titular_sigla_aneel": "EDP GOIÁS",
+        "concessionaria_lista_aneel": "EDP GOIÁS - EDP TRANSMISSAO GOIAS SA",
+        "empreendimento": "LT Itumbiara - Parnaíba, em 230 kV",
+        "siget_linha": 202
+      },
+      {
+        "contrato": "036/2017",
+        "titular_cnpj": "27821748000101",
+        "titular_sigla_aneel": "TRANSMISSORA SP-MG",
+        "concessionaria_lista_aneel": "TRANSMISSORA SP-MG - TRANSMISSORA SP-MG S.A.",
+        "empreendimento": "LT 500 kV Estreito - Cachoeira Paulista C1 e C2, CS, com 375 km cada.",
+        "siget_linha": 272
+      },
+      {
+        "contrato": "004/2016",
+        "titular_cnpj": "07779299000173",
+        "titular_sigla_aneel": "EDP GOIÁS",
+        "concessionaria_lista_aneel": "EDP GOIÁS - EDP TRANSMISSAO GOIAS SA",
+        "empreendimento": "SE 500 kV Luziânia - Compensador Estático 500 kV - (-150/+300) Mvar",
+        "siget_linha": 206
+      },
+      {
+        "contrato": "011/2021",
+        "titular_cnpj": "43076117000161",
+        "titular_sigla_aneel": "EDP NORTE",
+        "concessionaria_lista_aneel": "EDP NORTE - EDP TRANSMISSAO NORTE S/A",
+        "empreendimento": "LT 230 kV Abunã - Rio Branco, C3; SE 230/69 kV Tucumã; Trechos de LT 230 kV entre a SE Tucumã e a LT 230 kV Abunã - Rio Branco, C2.",
+        "siget_linha": 338
+      }
+    ]
+  },
+  {
+    "tarefa": "T0518",
+    "objeto": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:862",
+        "nome": "LT 230 kV Marituba - Utinga, C4 (CD)",
+        "concessionaria_epe": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1018",
+        "nome": "LT 230 kV Marituba - Utinga, C3 (CD)",
+        "concessionaria_epe": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:862",
+        "nome": "LT 230 kV Marituba - Utinga, C4 (CD)",
+        "concessionaria_epe": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1018",
+        "nome": "LT 230 kV Marituba - Utinga, C3 (CD)",
+        "concessionaria_epe": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "052/2017",
+        "titular_cnpj": "27960581000160",
+        "titular_sigla_aneel": "BRLIG",
+        "concessionaria_lista_aneel": "BRLIG - BRLIG IMPLANTACAO DE SISTEMAS DE TRANSMISSAO ELETRICA SOCIEDADE DE PROPOSITO ESPECIFICO LTDA",
+        "empreendimento": "LT 230 kV Marituba - Utinga (C3 e C4), Circuito Duplo, com 12,15 km",
+        "siget_linha": 267
+      }
+    ]
+  },
+  {
+    "tarefa": "T0522",
+    "objeto": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:1687",
+        "nome": "LT 230 kV Encruzo Novo - Miranda II, C1",
+        "concessionaria_epe": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:141",
+        "nome": "SE Encruzo Novo",
+        "concessionaria_epe": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1687",
+        "nome": "LT 230 kV Encruzo Novo - Miranda II, C1",
+        "concessionaria_epe": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:141",
+        "nome": "SE Encruzo Novo",
+        "concessionaria_epe": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "017/2010",
+        "titular_cnpj": "12285462000181",
+        "titular_sigla_aneel": "ENCRUZO",
+        "concessionaria_lista_aneel": "ENCRUZO - ENCRUZO NOVO TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "LT Miranda - Encruzo Novo, CS, em 230 kV SE Encruzo Novo 230/69 kV",
+        "siget_linha": 134
+      },
+      {
+        "contrato": "011/2026",
+        "titular_cnpj": "65898270000107",
+        "titular_sigla_aneel": "COLIBRI SUL",
+        "concessionaria_lista_aneel": "COLIBRI SUL - COLIBRI SUL TRANSMISSORA DE ENERGIA LTDA.",
+        "empreendimento": "- LT 230 kV Ponta Grossa - Canoinhas C1, CS",
+        "siget_linha": 403
+      },
+      {
+        "contrato": "019/2008",
+        "titular_cnpj": "10242700000146",
+        "titular_sigla_aneel": "COQUEIROS",
+        "concessionaria_lista_aneel": "COQUEIROS - COQUEIROS TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "LT 500 kV São Simão - Itaguaçu C1, LT 500 kV Itaguaçu - Barra dos Coqueiros 230 kV C1, SE Itaguaçu, SE Barra dos Coqueiros 230 kV e instalações associadas na SE São Simão.",
+        "siget_linha": 84
+      },
+      {
+        "contrato": "003/2024",
+        "titular_cnpj": "10242700000146",
+        "titular_sigla_aneel": "COQUEIROS",
+        "concessionaria_lista_aneel": "COQUEIROS - COQUEIROS TRANSMISSORA DE ENERGIA S/A",
+        "empreendimento": "LT 500 kV Marimbondo 2-Campinas, C1, CS.",
+        "siget_linha": 374
+      }
+    ]
+  },
+  {
+    "tarefa": "T0526",
+    "objeto": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+    "ativos": [
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:93",
+        "nome": "SE Capivara",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:111",
+        "nome": "SE Chavantes",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:237",
+        "nome": "SE Jurumirim",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:387",
+        "nome": "SE Salto Grande",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:433",
+        "nome": "SE Taquaruçu",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:93",
+        "nome": "SE Capivara",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:111",
+        "nome": "SE Chavantes",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:237",
+        "nome": "SE Jurumirim",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:387",
+        "nome": "SE Salto Grande",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:433",
+        "nome": "SE Taquaruçu",
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": []
+  },
+  {
+    "tarefa": "T0529",
+    "objeto": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:67",
+        "nome": "LT 230 kV Altamira - Transamazônica, C2",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1782",
+        "nome": "LT 230 kV Tapajós 2 - Transamazônica, C1",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1851",
+        "nome": "LT 230 kV Altamira - Xingu, C1",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:434",
+        "nome": "SE Tapajós 2",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:67",
+        "nome": "LT 230 kV Altamira - Transamazônica, C2",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1782",
+        "nome": "LT 230 kV Tapajós 2 - Transamazônica, C1",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1851",
+        "nome": "LT 230 kV Altamira - Xingu, C1",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "subestacao_id": "EPE_WEBMAP:SE:existente:434",
+        "nome": "SE Tapajós 2",
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": []
+  },
+  {
+    "tarefa": "T0551",
+    "objeto": "FMT - Firmonópolis Transmissora S.A.",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:1085",
+        "nome": "LT 230 kV Firminópolis - Trindade, C1",
+        "concessionaria_epe": "FMT - Firmonópolis Transmissora S.A.",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:1085",
+        "nome": "LT 230 kV Firminópolis - Trindade, C1",
+        "concessionaria_epe": "FMT - Firmonópolis Transmissora S.A.",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "008/2016",
+        "titular_cnpj": "24253735000195",
+        "titular_sigla_aneel": "Firminópolis",
+        "concessionaria_lista_aneel": "Firminópolis - FIRMINOPOLIS TRANSMISSAO S.A.",
+        "empreendimento": "Linha de Transmissão Trindade - Firminópolis, em 230 kV",
+        "siget_linha": 210
+      }
+    ]
+  },
+  {
+    "tarefa": "T0565",
+    "objeto": "ATE VIII - ATE VIII TRANSMISSORA DE ENERGIA SA",
+    "ativos": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:957",
+        "nome": "LT 230 kV Itacaiúnas - Carajás, C3",
+        "concessionaria_epe": "ATE VIII - ATE VIII TRANSMISSORA DE ENERGIA SA",
+        "situacao_planejamento": "existente"
+      },
+      {
+        "linha_id": "EPE_WEBMAP:existente:957",
+        "nome": "LT 230 kV Itacaiúnas - Carajás, C3",
+        "concessionaria_epe": "ATE VIII - ATE VIII TRANSMISSORA DE ENERGIA SA",
+        "situacao_planejamento": "existente"
+      }
+    ],
+    "contratos": []
+  }
+]

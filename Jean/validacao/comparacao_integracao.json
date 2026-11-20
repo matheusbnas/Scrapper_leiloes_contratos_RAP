@@ -1,0 +1,31 @@
+{
+  "fct_linha_transmissao_geo": {
+    "registros": 2635,
+    "cnpj_nulo_antes": 939,
+    "cnpj_nulo_depois": 907
+  },
+  "fct_subestacao_geo": {
+    "registros": 1106,
+    "cnpj_nulo_antes": 418,
+    "cnpj_nulo_depois": 404
+  },
+  "fct_linha_contrato": {
+    "cnpj_epe": {
+      "antes": 91,
+      "depois": 70
+    },
+    "contrato": {
+      "antes": 10,
+      "depois": 10
+    },
+    "grupo_titular": {
+      "antes": 10,
+      "depois": 10
+    }
+  },
+  "identidades_verificadas": 40,
+  "feicoes_preenchidas": 46,
+  "armazem_original_sha256": "14f587544b9b14c7fa917d5248751bb225475f748b818bd8c5afe398f8e83688",
+  "geometrias_preservadas": true,
+  "identidades_anteriores_preservadas": true
+}

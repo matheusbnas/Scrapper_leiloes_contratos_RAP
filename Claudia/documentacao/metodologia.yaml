@@ -1,0 +1,100 @@
+# metodologia.yaml — versão de máquina da pasta documentacao/ (manter igual aos .md)
+# Status: derivada do MANUAL.md, das 220 tarefas, dos JSONs de dados/ e do dicionário do Polímero v1.2.
+# Itens marcados pendente_jean = proposta ainda não aprovada pelo Jean (senior).
+versao: 2026-11-16
+pacote: Dev3
+fonte_de_verdade: ../MANUAL.md        # se houver conflito, o manual vence e o conflito vai para ../CLAUDE.md
+unidade_de_trabalho: {nome: cnpj_titular, cnpjs_unicos: 87, relacao: "D contido em A; C contido em A", mapa: ../fila_por_cnpj.csv}
+estados: ["A iniciar", "Em pesquisa", "Concluída com evidência", "Não comprovado", "Informativo"]
+fluxo_comum:
+  - {passo: 1, acao: escolher tarefa ou CNPJ}
+  - {passo: 2, acao: "ler recorte (dados/Txxxx.html e .json)"}
+  - {passo: 3, acao: "buscar fonte oficial (Polímero primeiro)"}
+  - {passo: 4, acao: "conferir CNPJ exato, período e unidade"}
+  - {passo: 5, acao: "salvar evidência com SHA256 e localizador"}
+  - {passo: 6, acao: decidir, responsavel: humano}
+  - {passo: 7, acao: "registrar em buscas, evidencias, decisoes e tarefas"}
+  - {passo: 8, acao: "autoconferência (humano) e propagar às tarefas do mesmo CNPJ"}
+secoes:
+  A:
+    arquivo: 01_bloco_A_titular_sem_grupo_por_contrato.md
+    tarefas: {faixa: "T0367-T0564", n: 89}
+    chave: contrato
+    tipo: investigar_e_resolver
+    situacoes: {sem_declaracao_no_polimero: 31, sem_grupo_ancoras_curadas: 58}
+    nota: "dataset de 2026-10-27 achou 24 CNPJs ausentes (36 tarefas); vale o dataset oficial; registrar a diferença"
+  C:
+    arquivo: 02_bloco_C_cadeia_do_lote.md
+    tarefas: {faixa: "T0587-T0647", n: 61}
+    chave: lote_chave
+    tipo: investigar_e_resolver
+    situacoes: {sem_grupo: 59, sem_contrato: 2}
+    sem_contrato: {tarefas: [T0616, T0622], vencedores: ["ELETROSUL (004/2014#1)", "EDP TRADING (005/2015#B3:07)"], tratamento: humano}
+    tabelas_do_recorte: [fct_cadeia_leilao, fct_lote_comparacao_oficial, fct_lote_contrato_setor, fct_lance_leilao, fct_lote_leilao]
+    cuidados: ["consórcio sem CNPJ: não inferir pelo nome", "vencedor_confirma=False é ponto de atenção", "fechar o CNPJ titular antes do lote"]
+    variante_de_chave: {tarefa: T0643, chave: "013/2015-1#12"}
+  D:
+    arquivo: 03_bloco_D_titular_sem_grupo_por_cnpj.md
+    tarefas: {faixa: "T0648-T0703", n: 56}
+    chave: cnpj
+    tipo: investigar_e_resolver
+    lote_1: {tarefas: "T0648-T0657", cnpjs: [HORIZON ES, PPTE, LXTE, NARANDIBA, TPAE, ETTM, POTIGUAR, LAZ, LEST, Firminópolis], estado: "aguardando aprovação do Jean"}
+  E:
+    arquivo: 04_bloco_E_informativos_cvm_polimero.md
+    tarefas: {faixa: "T0704-T0715", n: 12}
+    chave: cnpj
+    tipo: somente_informativo
+    estado_final: Informativo
+    regra: "Polímero é a base; FRE nunca atribui grupo"
+    preenchimento: concluido_em_2026-11-16
+  completude:
+    arquivo: 05_completude_T0566_T0567.md
+    tarefas: [T0566, T0567]
+    chave: "tabela.coluna"
+    tipo: investigar_e_resolver
+    detalhe:
+      T0566: {coluna: papel_controle, nulos: 90, depende_de: "conclusão dos CNPJs"}
+      T0567: {coluna: titular_cnpj, nulos: 1, contrato: "032/2018", atencao: "datas 1996-06-04 a 2026-06-03 incompatíveis com contrato de 2018"}
+    classificacao_por_registro: [dado_encontrado, nao_aplicavel, nao_publicado, provavel_erro_de_extracao]
+    sem_sql: true
+fontes:
+  base: {nome: Polímero ANEEL, uso: cadeia societária}
+  apoio: [SIGET, "atos ANEEL (CEDOC)", "leilões ANEEL (bloco C)"]
+  alerta: {nome: CVM FRE, regra: "nunca atribui grupo"}
+  proibido: ["resolver CAPTCHA", "contornar bloqueio", "vincular por nome parecido"]
+polimero:
+  arquivo: ../evidencias/_compartilhado/E_POLIMERO_composicao-societaria_2026-10-27.parquet
+  sha256: a9eb9431de08902b2a197459dd352b4f7c83a2175b4b065d57f544f9e6108a24
+  linhas: 1173901
+  periodos: {n: 41, de: 2018T1, ate: 2026T4, nota: "2026T4 tem só 366 linhas; nenhum dos 87 CNPJs aparece nele"}
+  bloco_de_declaracao: "linha de nível 0 até o próximo nível 0"
+  montar_arvore_por: pai   # NumCPFCNPJPaiCadeiaSocietaria; nunca pela posição das linhas
+  percentual: "sobre o nível acima; não multiplicado pela cadeia"
+  trimestre_0: "declaração de mudança societária relevante"
+  anomalias_para_registrar_sem_corrigir: ["mesmo CNPJ com nomes diferentes", "CNPJ do titular aparecendo como sócio dele", "PF com CPF mascarado", "estrangeiro sem CNPJ"]
+controlador:
+  regra_da_claudia: "maioria das ações = controlador; poucas ações = não controlador"
+  alerta: "o rótulo Controlador da ANEEL nem sempre é maioria; rótulo diferente de regra"
+  pendente_jean: true
+registro:
+  csv: {encoding: utf-8-sig, delimitador: ";", aspas: todas, fim_de_linha: CRLF, exportar_do_sheets: proibido_sem_conversao}
+  append_only: [buscas.csv, evidencias.csv, decisoes.csv]
+  ids: {busca: "Bnnnn", evidencia: "Dev3-Txxxx-Enn", decisao: "Dev3-Txxxx-Dnn"}
+  evidencia_compartilhada: {pasta: ../evidencias/_compartilhado/, pendente_jean: true}
+  manifesto: "regenerar só no fim"
+decisao:
+  concluida_com_evidencia: "cadeia até controlador final, fonte oficial, período, identidade conferida"
+  nao_comprovado: "sem prova em fonte oficial; registrar buscas, impedimento e próximo documento"
+  nunca: ["preencher ausência com zero", "presumir grupo", "tratar ausência de cadeia como independência"]
+  decide: humano   # Cláudia; Jean aprova o método
+pendencias_jean:
+  - criterio_de_controlador
+  - lista_de_grupos_cadastrados_ancoras_curadas   # não está no pacote
+  - controle_compartilhado_50_50
+  - evidencia_compartilhada
+  - tratamento_das_anomalias_do_dado
+  - modelos_de_redacao_da_conclusao
+papeis:
+  jean: {nivel: senior, faz: "aprova método e critérios"}
+  claudia: {faz: "decide grupo/papel/controlador final; portais com CAPTCHA; autoconferência; cartões"}
+  claude: {faz: "coleta, filtro, registro mecânico, rascunho, validação, backup, commit", nao_faz: "decidir grupo; escrever decisoes.csv; autoconferência; push sem pedido"}

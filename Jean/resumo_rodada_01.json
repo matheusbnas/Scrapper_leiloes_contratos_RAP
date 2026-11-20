@@ -1,0 +1,13 @@
+{
+  "tarefas": 129,
+  "status": {
+    "Em pesquisa": 106,
+    "Concluída com evidência": 23
+  },
+  "identidades_documentadas": 23,
+  "seed_aplicado": true,
+  "banco_reprocessado": false,
+  "celulas_nulas_examinadas": 7281,
+  "celulas_com_proposta": 46,
+  "observacao": "As demais tarefas permanecem em pesquisa; não foram declaradas resolvidas."
+}

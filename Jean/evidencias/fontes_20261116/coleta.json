@@ -1,0 +1,90 @@
+[
+  {
+    "tarefa": "T0373",
+    "arquivo": "mme_208_2018.pdf",
+    "url": "https://www.gov.br/mme/pt-br/arquivos/portaria-spe-208-2018-de-24-09-2018-transmissao.pdf",
+    "data_coleta": "2026-11-16T14:22:20.873774-03:00",
+    "url_final": "https://www.gov.br/mme/pt-br/arquivos/portaria-spe-208-2018-de-24-09-2018-transmissao.pdf",
+    "sha256": "a81e47374af514dc3ac49f5710f45f1cf19bad36603226d0152ef4da682f5821",
+    "bytes": 78444,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0376",
+    "arquivo": "mme_98_2020.pdf",
+    "url": "https://www.gov.br/mme/pt-br/assuntos/secretarias/secretaria-executiva/projetos-prioritarios-1/portarias-publicadas/2020/documentos/portaria-spe-098-2020-de-24-03-2020-transmcao.pdf/@@download/file",
+    "data_coleta": "2026-11-16T14:22:21.325309-03:00",
+    "url_final": "https://www.gov.br/mme/pt-br/assuntos/secretarias/secretaria-executiva/projetos-prioritarios-1/portarias-publicadas/2020/documentos/portaria-spe-098-2020-de-24-03-2020-transmcao.pdf/@@download/file",
+    "sha256": "b6773ccc22fe2b9c4d97e19fba3bd47df45a08afa0499e37addbc995fccb41f1",
+    "bytes": 50059,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0369",
+    "arquivo": "doe_sc_20210122.pdf",
+    "url": "https://portal.doe.sea.sc.gov.br/repositorio/2021/20210122/Jornal/2568.pdf",
+    "data_coleta": "2026-11-16T14:22:21.564029-03:00",
+    "url_final": "https://portal.doe.sea.sc.gov.br/repositorio/2021/20210122/Jornal/2568.pdf",
+    "sha256": "c58089ff4d5ece3e7b1d77d7f0209ee07c8e6c064c8bd270e375986f7986aac1",
+    "bytes": 16067934,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0370",
+    "arquivo": "aneel_voto_462_2025.pdf",
+    "url": "https://www2.aneel.gov.br/cedoc/adsp2025462_1.pdf",
+    "data_coleta": "2026-11-16T14:22:27.917519-03:00",
+    "resultado": "Falha na coleta",
+    "erro": "HTTP Error 403: Forbidden"
+  },
+  {
+    "tarefa": "T0380",
+    "arquivo": "mme_867_2010.pdf",
+    "url": "https://www.gov.br/mme/pt-br/arquivos/portaria-867-de-25-10-2010-publicado-no-dou-de-26-10-2010.pdf",
+    "data_coleta": "2026-11-16T14:38:38.796214-03:00",
+    "url_final": "https://www.gov.br/mme/pt-br/arquivos/portaria-867-de-25-10-2010-publicado-no-dou-de-26-10-2010.pdf",
+    "sha256": "67935a114e410f92a39016ef89b36fc810137d8a5e76fe0ef654b259b2034f67",
+    "bytes": 37968,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0391",
+    "arquivo": "mme_87_2015.pdf",
+    "url": "https://www.gov.br/mme/pt-br/arquivos/portaria-87-de-30-03-2015-publicado-no-dou-31-03-2015.pdf",
+    "data_coleta": "2026-11-16T14:38:39.168846-03:00",
+    "url_final": "https://www.gov.br/mme/pt-br/arquivos/portaria-87-de-30-03-2015-publicado-no-dou-31-03-2015.pdf",
+    "sha256": "6134820d36aa7e68ffafe3785ef6fa38020e04994c68ff94b37b6c4c1d8c6080",
+    "bytes": 32847,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0559",
+    "arquivo": "mme_395_2015.pdf",
+    "url": "https://www.gov.br/mme/pt-br/arquivos/portaria-n-395-2015.pdf",
+    "data_coleta": "2026-11-16T14:38:39.364949-03:00",
+    "url_final": "https://www.gov.br/mme/pt-br/arquivos/portaria-n-395-2015.pdf",
+    "sha256": "400f78c9da7c7f08697ef46afeb820784405dc6012642f7490b48e3c446e7aea",
+    "bytes": 30999,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0488",
+    "arquivo": "doe_rn_20250313.pdf",
+    "url": "https://webdisk.diariooficial.rn.gov.br/Jornal/12025-03-13.pdf",
+    "data_coleta": "2026-11-16T14:38:39.659764-03:00",
+    "url_final": "https://webdisk.diariooficial.rn.gov.br/Jornal/12025-03-13.pdf",
+    "sha256": "3448e69e33abb7c9483b7a35453bdad06984ece0a3d34e8c5fea2d29f591f82f",
+    "bytes": 10963286,
+    "resultado": "PDF oficial salvo"
+  },
+  {
+    "tarefa": "T0438",
+    "arquivo": "dou_20101213.pdf",
+    "url": "https://www.gov.br/mme/pt-br/arquivos/do-13-12-2010-s1.pdf/@@download/file",
+    "data_coleta": "2026-11-16T14:38:42.623818-03:00",
+    "url_final": "https://www.gov.br/mme/pt-br/arquivos/do-13-12-2010-s1.pdf/@@download/file",
+    "sha256": "fc2c69d943860a3943d7f88e1dfb8165dc2906637664793c271979c547539968",
+    "bytes": 1996575,
+    "resultado": "PDF oficial salvo"
+  }
+]

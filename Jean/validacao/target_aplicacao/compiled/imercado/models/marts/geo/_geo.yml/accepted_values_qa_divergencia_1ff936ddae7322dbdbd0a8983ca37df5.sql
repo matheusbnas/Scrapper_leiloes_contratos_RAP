@@ -1,0 +1,22 @@
+
+    
+    
+
+with all_values as (
+
+    select
+        severidade as value_field,
+        count(*) as n_records
+
+    from "armazem"."marts"."qa_divergencias_geo"
+    group by severidade
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'alta','media','baixa','informativa'
+)
+
+

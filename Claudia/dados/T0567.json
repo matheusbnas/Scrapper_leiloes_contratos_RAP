@@ -1,0 +1,46 @@
+{
+  "tarefa": "T0567",
+  "id": "vw_lacunas_de_dados:dim_contrato_transmissao.titular_cnpj",
+  "registro_original": {
+    "tabela": "dim_contrato_transmissao",
+    "coluna": "titular_cnpj",
+    "linhas": 413,
+    "nulos": 1,
+    "pct_preenchido": 99.8,
+    "classe": "lacuna",
+    "explicacao": "Um contrato do SIGET está sem CNPJ do agente.",
+    "acao": "Verificar o contrato no SIGET (linha indicada no teste not_null_stg_siget__contratos_cnpj)."
+  },
+  "comparacao_desagio": null,
+  "recortes_exatos": {
+    "marts.dim_contrato_transmissao — somente registros com titular_cnpj nulo": [
+      {
+        "contrato": "032/2018",
+        "ide_ccd": 6444,
+        "titular_cnpj": null,
+        "titular_sigla_aneel": null,
+        "titular_id_agente_aneel": null,
+        "data_assinatura": "1996-06-04",
+        "data_termino": "2026-06-03",
+        "empreendimento": null,
+        "ufs": null,
+        "concessionaria_lista_aneel": null,
+        "rap_ciclo": null,
+        "rap_siget_mm": null,
+        "rap_siget_ativa_mm": null,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 0,
+        "empreendimentos_siget": 0,
+        "grupo_controle": "(sem declaração no Polímero)",
+        "papel_controle": null,
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": null,
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 69
+      }
+    ]
+  }
+}

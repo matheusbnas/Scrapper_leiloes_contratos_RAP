@@ -1,0 +1,22 @@
+
+    
+    
+
+with all_values as (
+
+    select
+        forca as value_field,
+        count(*) as n_records
+
+    from "armazem"."marts"."fct_linha_contrato"
+    group by forca
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'curado','forte','media','ambiguo'
+)
+
+
