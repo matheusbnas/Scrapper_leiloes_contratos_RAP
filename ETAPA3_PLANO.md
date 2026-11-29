@@ -8,6 +8,14 @@ Guia pessoal para retomar a etapa 3. Situação registrada em 25/11/2026.
 >
 > Relatório final às 17:30, comentado no card: total por status e % da fila (366), dificuldades e bloqueios, e backlog (cerca de 222 tarefas de cadeia do lote em 52 leilões). Compactar a pasta Dev2 para a integração.
 
+## Situação em 28/11/2026
+
+- As 80 tarefas novas foram tratadas. Com as 8 de 24/11, a meta de 88 do card foi atingida.
+- Em 26/11, o script `registrar_etapa3_20261125.py` tinha registrado as 60 tarefas da cadeia do lote como "Não comprovado", com texto genérico. Em 28/11, o script `Matheus/scripts/registrar_etapa3_20261128.py` substituiu essas decisões (`substitui_decisao_id`). Ele usa os avisos de homologação S29–S34 e o cruzamento de objeto S03 × S01 × S02.
+- Fontes novas em `Matheus/evidencias/_compartilhado/`: S29–S34 (avisos de 1/2004, 4/2008, 1/2009, 13/2015 1ª etapa, 5/2015 e 1/2024) e S35–S38 (listas de editais da API, de onde vêm os ids).
+- Fila (366 tarefas): **153** concluídas com evidência, **5** informativas, **2** não comprovadas e **206** a iniciar.
+- Faltam os passos 6 e 7: zip, commit, push e PR.
+
 ## Situação em 25/11/2026
 
 - Fila: **366** tarefas. **80** concluídas com evidência, **5** informativas e **281** a iniciar.
@@ -83,6 +91,8 @@ Manter "Informativo". Registrar a linha do SIGET como evidência e a explicaçã
 Cada ✋ é um ponto de confirmação antes de executar.
 
 1. ~~Atualizar a branch `evidencias-etapa3` com a `master`.~~ **Feito em 25/11.**
+> Passos 2 a 5 **feitos em 28/11**: fontes S29–S38, script `registrar_etapa3_20261128.py` rodado (80 tarefas; a segunda execução registrou 0) e relatório preenchido abaixo.
+
 2. ✋ **Baixar as fontes oficiais** (a partir de S24) para `Matheus/evidencias/_compartilhado/`:
    - avisos de homologação e resultados dos leilões 005/2015, 013/2015 (1ª etapa), 001/2009, 001/2004 e 004/2008, pelo portal https://leilao.aneel.gov.br (o link de cada tarefa está em `links_oficiais`);
    - a página de concessões do RI da TAESA (https://ri.taesa.com.br/a-taesa/concessoes/), para completude e alertas;
@@ -138,6 +148,42 @@ Backlog
 - __
 
 Pacote Dev2 compactado: Dev2_etapa3_20261125.zip
+```
+
+### Relatório preenchido (28/11/2026)
+
+```
+Dev2 — relatório da etapa 3 (28/11/2026)
+
+Fila: 366 tarefas
+- Concluída com evidência: 153 (41,8%)
+- Não comprovado: 2 (0,5%)
+- Informativo: 5 (1,4%)
+- A iniciar: 206 (56,3%)
+Tratadas até agora: 160 de 366 (43,7%)
+
+Etapa 3 (meta 88): 88 tratadas (80 em 28/11 + 8 em 24/11)
+- Cadeia do lote: 005/2015 17/17 · 013/2015 17/17 · 001/2009 12/12 · 001/2004 11/11 · 004/2008 11/11
+  - 46 lotes ligados ao contrato pelo objeto, com o vencedor conferido no aviso de homologação
+  - 2 lotes sem contrato próprio, com o objeto leiloado de novo: 001/2004#3 → 005/2006#7; 001/2009#2 → 001/2010#2 e #3
+  - 14 lotes "005/2015#B3:xx" são, na verdade, lotes do Leilão 1/2024 (erro de chave do pipeline)
+- Completude: 15/15 (13 concluídas e 2 não comprovadas: T0064 Polímero e T0071 OCR)
+  - Achado: o Transirapé tem "entrou em operação maio de 2007" no RI, mas o campo ficou vazio (falha de extração)
+- Alertas RI × SIGET: 5/5 como Informativo, cada um com a explicação provável
+
+Dificuldades e bloqueios
+- Erro de chave no pipeline: na API de sessões, o registro 41 (rotulado 05/2015) traz também os 15 lotes do 1/2024. O pipeline deve usar o CODIGOLEILAO de cada XML.
+- Avisos antigos (2004 a 2016) não publicam CNPJ; só o do 1/2024 publica. O aviso do 1/2004 é só imagem, conferido visualmente.
+- O portal de contratos e o CEDOC seguem sem uso (HTTP 403 nas rodadas anteriores). A cláusula do objeto dos contratos não foi conferida visualmente.
+- O S03 (dados abertos) tem textos truncados ou repetidos: no 1/2024 o lote 4 repete o lote 3, e no 001/2004#9 o circuito vem como C1, mas o aviso e o contrato dizem C2.
+- Para T0363 (RAP da EDTE), não foi possível reconciliar RI e SIGET com as fontes salvas.
+
+Backlog
+- Cadeia do lote: 206 tarefas em 50 leilões (fora da etapa 3)
+- T0143–T0145 (001/2024#2, #12 e #13) já podem ser fechadas com as fontes desta rodada (S34 e contratos 005/2024, 015/2024 e 016/2024)
+- T0064 (Polímero) e T0071 (OCR dos 241 PDFs) dependem de outra base ou ferramenta
+
+Pacote Dev2 compactado: Dev2_etapa3_20261128.zip
 ```
 
 Para contar os status depois de rodar o script (na pasta `Matheus`):
