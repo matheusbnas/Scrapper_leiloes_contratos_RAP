@@ -1,0 +1,3467 @@
+[
+  {
+    "tarefa": "T0369",
+    "objeto": "TSBE - Transmissora Sul Brasileira de Energia S A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14820905000112",
+        "SigPessoa": "TSBE",
+        "NomRazaoSocial": "TRANSMISSORA SUL BRASILEIRA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8715,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "13289882000107",
+        "SigPessoa": "TESB",
+        "NomRazaoSocial": "TRANSMISSORA DE ENERGIA SUL BRASIL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8706,
+        "similaridade": 0.922
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16383969000129",
+        "SigPessoa": "TSLE",
+        "NomRazaoSocial": "TRANSMISSORA SUL LITORANEA DE ENERGIA S.A. - TSLE",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8716,
+        "similaridade": 0.904
+      }
+    ]
+  },
+  {
+    "tarefa": "T0371",
+    "objeto": "EDP",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "28630316000186",
+        "SigPessoa": "EDP Smart Energia",
+        "NomRazaoSocial": "EDP SMART ENERGIA LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 3294,
+        "similaridade": 0.804
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "03491591000135",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EDP LAJEADO ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3291,
+        "similaridade": 0.804
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "43076117000161",
+        "SigPessoa": "EDP NORTE",
+        "NomRazaoSocial": "EDP TRANSMISSAO NORTE S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 3302,
+        "similaridade": 0.8
+      }
+    ]
+  },
+  {
+    "tarefa": "T0380",
+    "objeto": "EOL MAR E TERRA - Eólica Mar e Terra Geração e Comercialização",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10288438000170",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EOLICA MAR E TERRA GERACAO E COMERCIALIZACAO DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3972,
+        "similaridade": 0.955
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05532529000170",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EOLICA FORMOSA GERACAO E COMERCIALIZACAO DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3933,
+        "similaridade": 0.865
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10288502000113",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EOLICA BELA VISTA GERACAO E COMERCIALIZACAO DE ENERGIA SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3875,
+        "similaridade": 0.864
+      }
+    ]
+  },
+  {
+    "tarefa": "T0381",
+    "objeto": "AW1",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "29481536000158",
+        "SigPessoa": "Anemus Wind 1",
+        "NomRazaoSocial": "ANEMUS WIND 1 PARTICIPACOES S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 356,
+        "similaridade": 0.735
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42166169000166",
+        "SigPessoa": "Kairos Wind 1",
+        "NomRazaoSocial": "KAIROS WIND 1 ENERGIA S A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5480,
+        "similaridade": 0.717
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "44152818000103",
+        "SigPessoa": "",
+        "NomRazaoSocial": "NEW SOLAR 15 SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6227,
+        "similaridade": 0.614
+      }
+    ]
+  },
+  {
+    "tarefa": "T0385",
+    "objeto": "FORMOSA - EÓLICA FORMOSA LTDA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12985229000101",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EOLICABRAS LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4118,
+        "similaridade": 0.923
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05532541000184",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EOLICA FORTIM LTDA",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3934,
+        "similaridade": 0.911
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05532566000188",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EOLICA MACEIO LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3967,
+        "similaridade": 0.9
+      }
+    ]
+  },
+  {
+    "tarefa": "T0387",
+    "objeto": "NEW ENERGY - New Energy Options Ltda",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04245220000136",
+        "SigPessoa": "NEW ENERGY",
+        "NomRazaoSocial": "NEW ENERGY OPTIONS GERACAO DE ENERGIA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6212,
+        "similaridade": 0.875
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "44151315000105",
+        "SigPessoa": "",
+        "NomRazaoSocial": "NEW SOLAR 08 SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6220,
+        "similaridade": 0.799
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "44187521000175",
+        "SigPessoa": "",
+        "NomRazaoSocial": "NEW SOLAR 10 SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6222,
+        "similaridade": 0.799
+      }
+    ]
+  },
+  {
+    "tarefa": "T0389",
+    "objeto": "PTE - Paranaíba Trasnmissora de Energia S.A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17553029000101",
+        "SigPessoa": "PARANAÍBA",
+        "NomRazaoSocial": "PARANAIBA TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 6533,
+        "similaridade": 0.994
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05292918000175",
+        "SigPessoa": "PATESA",
+        "NomRazaoSocial": "PARAISO-ACU TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 6527,
+        "similaridade": 0.923
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "36920154000149",
+        "SigPessoa": "ASA BRANCA",
+        "NomRazaoSocial": "ASA BRANCA TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 507,
+        "similaridade": 0.914
+      }
+    ]
+  },
+  {
+    "tarefa": "T0391",
+    "objeto": "CAIÇARA I - Usina de Energia Eólica Caiçara I SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15313271000174",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA DE ENERGIA EOLICA CAICARA I SPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9098,
+        "similaridade": 0.982
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15313113000114",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA DE ENERGIA EOLICA CAICARA II SPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9099,
+        "similaridade": 0.976
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15394399000100",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA DE ENERGIA EOLICA CARCARA II SPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9101,
+        "similaridade": 0.97
+      }
+    ]
+  },
+  {
+    "tarefa": "T0395",
+    "objeto": "VALE - Vale S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33592510000588",
+        "SigPessoa": "Vale Energia",
+        "NomRazaoSocial": "VALE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9416,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33592510000154",
+        "SigPessoa": "VALE",
+        "NomRazaoSocial": "VALE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9415,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42590364000119",
+        "SigPessoa": "VALESUL",
+        "NomRazaoSocial": "VALESUL ALUMINIO S A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9421,
+        "similaridade": 0.871
+      }
+    ]
+  },
+  {
+    "tarefa": "T0397",
+    "objeto": "CDSA - Centrais Elétricas Cachoeira Dourada S/A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "88446034000155",
+        "SigPessoa": "ELETROCAR",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS DE CARAZINHO SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1522,
+        "similaridade": 0.911
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08879127000134",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS CESAR FILHO LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1519,
+        "similaridade": 0.906
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12050083000102",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS ITAPARICA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1528,
+        "similaridade": 0.905
+      }
+    ]
+  },
+  {
+    "tarefa": "T0398",
+    "objeto": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18433682000191",
+        "SigPessoa": "CSP-G & T",
+        "NomRazaoSocial": "COMPANHIA SAO PATRICIO DE GERACAO E TRANSMISSAO DE ENERGIA ELETRICA - CSP-G&T",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 2478,
+        "similaridade": 0.874
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "39881421000104",
+        "SigPessoa": "CEEE-G",
+        "NomRazaoSocial": "COMPANHIA ESTADUAL DE GERACAO DE ENERGIA ELETRICA - CEEE-G",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2438,
+        "similaridade": 0.867
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08215996000164",
+        "SigPessoa": "",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA VALE DO SAO SIMAO - EM RECUPERACAO JUDICIAL",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2436,
+        "similaridade": 0.863
+      }
+    ]
+  },
+  {
+    "tarefa": "T0401",
+    "objeto": "Celpa",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "60421211000200",
+        "SigPessoa": "CELUCAT S/A",
+        "NomRazaoSocial": "CELUCAT S/A",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1483,
+        "similaridade": 0.824
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14414973000181",
+        "SigPessoa": "CETREL",
+        "NomRazaoSocial": "CETREL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2103,
+        "similaridade": 0.813
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42278796001080",
+        "SigPessoa": "CENIBRA S/A",
+        "NomRazaoSocial": "CELULOSE NIPO-BRASILEIRA S.A. - CENIBRA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1485,
+        "similaridade": 0.804
+      }
+    ]
+  },
+  {
+    "tarefa": "T0403",
+    "objeto": "EMAE",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07590753000143",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EMATEX INDUSTRIAL E COMERCIAL TEXTIL LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3392,
+        "similaridade": 0.793
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17159856000107",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EMPA S/A SERVICOS DE ENGENHARIA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3398,
+        "similaridade": 0.774
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "28630316000186",
+        "SigPessoa": "EDP Smart Energia",
+        "NomRazaoSocial": "EDP SMART ENERGIA LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 3294,
+        "similaridade": 0.763
+      }
+    ]
+  },
+  {
+    "tarefa": "T0405",
+    "objeto": "RNEST - Refinaria Abreu e Lima SA RNEST",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "09474270000109",
+        "SigPessoa": "",
+        "NomRazaoSocial": "REFINARIA ABREU E LIMA S. A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7159,
+        "similaridade": 0.962
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "40180943000168",
+        "SigPessoa": "",
+        "NomRazaoSocial": "REFINARIA DE MANAUS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7160,
+        "similaridade": 0.883
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "41777706000141",
+        "SigPessoa": "",
+        "NomRazaoSocial": "REFINARIA DE MATARIPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7161,
+        "similaridade": 0.874
+      }
+    ]
+  },
+  {
+    "tarefa": "T0410",
+    "objeto": "ITAIPU - ITAIPU Binacional",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "00395988001611",
+        "SigPessoa": "ITAIPU",
+        "NomRazaoSocial": "ITAIPU",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5298,
+        "similaridade": 0.875
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "60701190000104",
+        "SigPessoa": "Itau",
+        "NomRazaoSocial": "ITAU UNIBANCO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5322,
+        "similaridade": 0.85
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "61532644000115",
+        "SigPessoa": "ITAÚSA",
+        "NomRazaoSocial": "ITAUSA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5324,
+        "similaridade": 0.796
+      }
+    ]
+  },
+  {
+    "tarefa": "T0415",
+    "objeto": "FIBRAPLAC - Fibraplac Chapas de MDF Ltda",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "11815365000190",
+        "SigPessoa": "",
+        "NomRazaoSocial": "FI BRA GERACAO LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4298,
+        "similaridade": 0.84
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "54949912000133",
+        "SigPessoa": "",
+        "NomRazaoSocial": "FIBRA SA",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4301,
+        "similaridade": 0.83
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "40809473000159",
+        "SigPessoa": "FEANBE AGROPECUARIA",
+        "NomRazaoSocial": "FEANBE AGROPECUARIA E PARTICIPACOES LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4272,
+        "similaridade": 0.731
+      }
+    ]
+  },
+  {
+    "tarefa": "T0418",
+    "objeto": "BONS VENTOS - BONS VENTOS GERADORA DE ENERGIA S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "11637090000142",
+        "SigPessoa": "",
+        "NomRazaoSocial": "BRASVENTOS EOLO GERADORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1044,
+        "similaridade": 0.848
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "09032144000102",
+        "SigPessoa": "",
+        "NomRazaoSocial": "BONASERA ENERGETICA SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 959,
+        "similaridade": 0.822
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16611564000109",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VENTOS DO NORTE 6 GERADORA DE ENERGIA S/A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9825,
+        "similaridade": 0.818
+      }
+    ]
+  },
+  {
+    "tarefa": "T0419",
+    "objeto": "APERAM INOX AMÉRICA DO SUL S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33390170000189",
+        "SigPessoa": "ACESITA",
+        "NomRazaoSocial": "APERAM INOX AMERICA DO SUL S.A.",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 386,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08815601000164",
+        "SigPessoa": "AMAPARI",
+        "NomRazaoSocial": "AMAPARI ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 315,
+        "similaridade": 0.809
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "75566406000135",
+        "SigPessoa": "",
+        "NomRazaoSocial": "APAE DE MORRO DA FUMACA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 384,
+        "similaridade": 0.8
+      }
+    ]
+  },
+  {
+    "tarefa": "T0422",
+    "objeto": "SUZANO - Suzano Papel e Celulose SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16404287004738",
+        "SigPessoa": "",
+        "NomRazaoSocial": "SUZANO S.A.",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8401,
+        "similaridade": 0.857
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16404287001399",
+        "SigPessoa": "",
+        "NomRazaoSocial": "SUZANO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8399,
+        "similaridade": 0.857
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16404287000155",
+        "SigPessoa": "",
+        "NomRazaoSocial": "SUZANO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8400,
+        "similaridade": 0.857
+      }
+    ]
+  },
+  {
+    "tarefa": "T0423",
+    "objeto": "ATE II - ATE II TRANSMISSORA DE ENERGIA S.A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05868787000121",
+        "SigPessoa": "ATE II",
+        "NomRazaoSocial": "ATE II TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 591,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17330292000123",
+        "SigPessoa": "ATE XVII",
+        "NomRazaoSocial": "ATE XVII TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 599,
+        "similaridade": 0.984
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18249892000124",
+        "SigPessoa": "ATE XXII",
+        "NomRazaoSocial": "ATE XXII TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 603,
+        "similaridade": 0.984
+      }
+    ]
+  },
+  {
+    "tarefa": "T0425",
+    "objeto": "CIEN - Companhia de Interconexão Energética",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04811856000106",
+        "SigPessoa": "PETROLINA",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA DE PETROLINA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2410,
+        "similaridade": 0.906
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12850712000189",
+        "SigPessoa": "",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA BANDEIRANTE",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2402,
+        "similaridade": 0.899
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "28127776000196",
+        "SigPessoa": "UTE Nardini",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA NARDINI",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2424,
+        "similaridade": 0.896
+      }
+    ]
+  },
+  {
+    "tarefa": "T0426",
+    "objeto": "Votorantim CimentosVOTORANTIM CIMENTOS - Votorantim Cimentos Ltda.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "01637895000132",
+        "SigPessoa": "VCSA",
+        "NomRazaoSocial": "VOTORANTIM CIMENTOS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9956,
+        "similaridade": 0.963
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10656452000180",
+        "SigPessoa": "VCNNE",
+        "NomRazaoSocial": "VOTORANTIM CIMENTOS N/NE S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9955,
+        "similaridade": 0.938
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "96824594000124",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VOTORANTIM CIMENTOS BRASIL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9953,
+        "similaridade": 0.926
+      }
+    ]
+  },
+  {
+    "tarefa": "T0427",
+    "objeto": "CEMIG - Companhia Energética de Minas Gerais",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17155730000164",
+        "SigPessoa": "CEMIG",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA DE MINAS GERAIS-CEMIG",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 2408,
+        "similaridade": 0.973
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "00070698000111",
+        "SigPessoa": "CEB",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA DE BRASILIA",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2407,
+        "similaridade": 0.94
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "28942127000149",
+        "SigPessoa": "",
+        "NomRazaoSocial": "COMPANHIA ENERGETICA MIRANDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2423,
+        "similaridade": 0.939
+      }
+    ]
+  },
+  {
+    "tarefa": "T0429",
+    "objeto": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "13279118000142",
+        "SigPessoa": "SLTE",
+        "NomRazaoSocial": "SETE LAGOAS TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 7848,
+        "similaridade": 0.894
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07114999000149",
+        "SigPessoa": "EVOLTZ IV",
+        "NomRazaoSocial": "EVOLTZ IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 4210,
+        "similaridade": 0.884
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18314074000168",
+        "SigPessoa": "SJT/SÃO JOÃO",
+        "NomRazaoSocial": "SAO JOAO TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 7643,
+        "similaridade": 0.862
+      }
+    ]
+  },
+  {
+    "tarefa": "T0432",
+    "objeto": "EOL MORRÃO - Centrais Elétricas Morrão SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12049829000168",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS MORRAO S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1587,
+        "similaridade": 0.949
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12041214000195",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS MARON S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1586,
+        "similaridade": 0.94
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04542038000147",
+        "SigPessoa": "CEBEL",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS BELEM S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1518,
+        "similaridade": 0.917
+      }
+    ]
+  },
+  {
+    "tarefa": "T0435",
+    "objeto": "SÃO ROQUE",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15116321000123",
+        "SigPessoa": "UHE São Roque",
+        "NomRazaoSocial": "SAO ROQUE ENERGETICA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7669,
+        "similaridade": 0.88
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "41986535000160",
+        "SigPessoa": "SAO ROQUE ENERG. SPE",
+        "NomRazaoSocial": "SAO ROQUE ENERGIA SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7670,
+        "similaridade": 0.873
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07063930000214",
+        "SigPessoa": "",
+        "NomRazaoSocial": "SAO JOAQUIM ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7647,
+        "similaridade": 0.823
+      }
+    ]
+  },
+  {
+    "tarefa": "T0437",
+    "objeto": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16383969000129",
+        "SigPessoa": "TSLE",
+        "NomRazaoSocial": "TRANSMISSORA SUL LITORANEA DE ENERGIA S.A. - TSLE",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8716,
+        "similaridade": 0.979
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14820905000112",
+        "SigPessoa": "TSBE",
+        "NomRazaoSocial": "TRANSMISSORA SUL BRASILEIRA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8715,
+        "similaridade": 0.917
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07859971003660",
+        "SigPessoa": "",
+        "NomRazaoSocial": "TRANSMISSORA ALIANCA DE ENERGIA ELETRICA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8669,
+        "similaridade": 0.908
+      }
+    ]
+  },
+  {
+    "tarefa": "T0438",
+    "objeto": "BRASVENTOS EOLO - Brasventos Eolo Gerador de Energia S.A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "11637090000142",
+        "SigPessoa": "",
+        "NomRazaoSocial": "BRASVENTOS EOLO GERADORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1044,
+        "similaridade": 0.963
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16606616000140",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VENTOS DO NORTE 1 GERADORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9821,
+        "similaridade": 0.871
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16611564000109",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VENTOS DO NORTE 6 GERADORA DE ENERGIA S/A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9825,
+        "similaridade": 0.871
+      }
+    ]
+  },
+  {
+    "tarefa": "T0440",
+    "objeto": "BAGUARI I GERAÇÃO",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "09568947000178",
+        "SigPessoa": "BAGUARI",
+        "NomRazaoSocial": "BAGUARI ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 719,
+        "similaridade": 0.905
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07799995000141",
+        "SigPessoa": "BAGUARI I",
+        "NomRazaoSocial": "BAGUARI I GERACAO DE ENERGIA ELETRICA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 720,
+        "similaridade": 0.888
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05486723000166",
+        "SigPessoa": "",
+        "NomRazaoSocial": "BIOGERACAO ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 873,
+        "similaridade": 0.815
+      }
+    ]
+  },
+  {
+    "tarefa": "T0441",
+    "objeto": "CPFL TRA MORRO AGUDO - CPFL TRANSMISSÃO MORRO AGUDO SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "92715812000131",
+        "SigPessoa": "CPFL Transmissão",
+        "NomRazaoSocial": "CPFL TRANSMISSAO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 2935,
+        "similaridade": 0.914
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "21986001000127",
+        "SigPessoa": "MORRO AGUDO",
+        "NomRazaoSocial": "CPFL TRANSMISSAO DE ENERGIA MORRO AGUDO LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2931,
+        "similaridade": 0.891
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33062635000172",
+        "SigPessoa": "CPFL SUL I",
+        "NomRazaoSocial": "CPFL TRANSMISSAO DE ENERGIA SUL I LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2933,
+        "similaridade": 0.882
+      }
+    ]
+  },
+  {
+    "tarefa": "T0442",
+    "objeto": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14029911000156",
+        "SigPessoa": "ETN",
+        "NomRazaoSocial": "EXTREMOZ TRANSMISSORA DO NORDESTE - ETN S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 4231,
+        "similaridade": 0.971
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08600252000163",
+        "SigPessoa": "ETES",
+        "NomRazaoSocial": "EMPRESA DE TRANSMISSAO DO ESPIRITO SANTO S.A. - ETES",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 3429,
+        "similaridade": 0.784
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "25224629000146",
+        "SigPessoa": "ETAP",
+        "NomRazaoSocial": "ETAP EMPRESA TRANSMISSORA AGRESTE POTIGUAR S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 4182,
+        "similaridade": 0.782
+      }
+    ]
+  },
+  {
+    "tarefa": "T0443",
+    "objeto": "GELG Geração e Transmissão S/A - CELG GT",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "06981176000158",
+        "SigPessoa": "CEMIG-GT",
+        "NomRazaoSocial": "CEMIG GERACAO E TRANSMISSAO S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 1493,
+        "similaridade": 0.847
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02592182000162",
+        "SigPessoa": "GACEL",
+        "NomRazaoSocial": "GALERA CENTRAIS ELETRICAS S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4543,
+        "similaridade": 0.82
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14180940000114",
+        "SigPessoa": "",
+        "NomRazaoSocial": "GERACAO BIOMASSA  VISTA  ALEGRE I S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4614,
+        "similaridade": 0.806
+      }
+    ]
+  },
+  {
+    "tarefa": "T0446",
+    "objeto": "CSA - Thyssenkrupp CSA Siderurgica do Atlântico",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "50942135000144",
+        "SigPessoa": "",
+        "NomRazaoSocial": "THYSSENKRUPP METALURGICA CAMPO LIMPO LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8595,
+        "similaridade": 0.878
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "51544021000109",
+        "SigPessoa": "",
+        "NomRazaoSocial": "TAPIRAPUAN S/A. - INDUSTRIA E COMERCIO",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8465,
+        "similaridade": 0.767
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08529833000156",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CASTEL FRUTAS INDUSTRIA E COMERCIO LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1383,
+        "similaridade": 0.764
+      }
+    ]
+  },
+  {
+    "tarefa": "T0447",
+    "objeto": "CANDEIAS - CANDEIAS ENERGIA S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "09497818000136",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CANDEIAS ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1259,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "09497818000217",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CANDEIAS ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 1260,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42413145000164",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CANDEIA ENERGIA SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1258,
+        "similaridade": 0.891
+      }
+    ]
+  },
+  {
+    "tarefa": "T0448",
+    "objeto": "CPFL PIRACICABA - CPFL TRANSMISSÃO PIRACICABA SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "92715812000131",
+        "SigPessoa": "CPFL Transmissão",
+        "NomRazaoSocial": "CPFL TRANSMISSAO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 2935,
+        "similaridade": 0.914
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17079395000162",
+        "SigPessoa": "PIRACICABA",
+        "NomRazaoSocial": "CPFL TRANSMISSAO DE ENERGIA PIRACICABA LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2932,
+        "similaridade": 0.899
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33062635000172",
+        "SigPessoa": "CPFL SUL I",
+        "NomRazaoSocial": "CPFL TRANSMISSAO DE ENERGIA SUL I LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2933,
+        "similaridade": 0.868
+      }
+    ]
+  },
+  {
+    "tarefa": "T0450",
+    "objeto": "NEO - NEOENERGIA OPERAÇÃO E MANUTENÇÃO S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "27847973000117",
+        "SigPessoa": "DOURADOS",
+        "NomRazaoSocial": "NEOENERGIA DOURADOS TRANSMISSAO DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 6185,
+        "similaridade": 0.878
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "28438834000100",
+        "SigPessoa": "EKTT 7",
+        "NomRazaoSocial": "NEOENERGIA MORRO DO CHAPEU TRANSMISSAO E ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 6190,
+        "similaridade": 0.877
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "27853556000187",
+        "SigPessoa": "SOBRAL",
+        "NomRazaoSocial": "NEOENERGIA SOBRAL TRANSMISSAO DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 6198,
+        "similaridade": 0.874
+      }
+    ]
+  },
+  {
+    "tarefa": "T0451",
+    "objeto": "ELETROBRAS - Centrais Elétricas Brasileiras S/A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12050083000102",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS ITAPARICA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1528,
+        "similaridade": 0.915
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04542038000147",
+        "SigPessoa": "CEBEL",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS BELEM S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1518,
+        "similaridade": 0.912
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18911031000160",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS ABIL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1534,
+        "similaridade": 0.904
+      }
+    ]
+  },
+  {
+    "tarefa": "T0454",
+    "objeto": "GUILMAN/AMORI - Consórcio GUILMAN/AMORIM",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05521579000151",
+        "SigPessoa": "UHEPHMG001079-0",
+        "NomRazaoSocial": "CONSORCIO UHE GUILMAN AMORIM",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2684,
+        "similaridade": 0.967
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05521579000232",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CONSORCIO UHE GUILMAN AMORIM",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2683,
+        "similaridade": 0.967
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35611754000162",
+        "SigPessoa": "CGH Tarumirim",
+        "NomRazaoSocial": "CONSORCIO TARUMIRIM",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2681,
+        "similaridade": 0.886
+      }
+    ]
+  },
+  {
+    "tarefa": "T0455",
+    "objeto": "MGE TRA - MGE TRANSMISSO SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "11638929000167",
+        "SigPessoa": "MGE",
+        "NomRazaoSocial": "MGE TRANSMISSAO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 5986,
+        "similaridade": 0.974
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04368943000122",
+        "SigPessoa": "COPEL-TRANS",
+        "NomRazaoSocial": "COPEL TRANSMISSAO S.A.",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2853,
+        "similaridade": 0.837
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "92715812000131",
+        "SigPessoa": "CPFL Transmissão",
+        "NomRazaoSocial": "CPFL TRANSMISSAO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 2935,
+        "similaridade": 0.808
+      }
+    ]
+  },
+  {
+    "tarefa": "T0456",
+    "objeto": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15286382000139",
+        "SigPessoa": "TP NORTE",
+        "NomRazaoSocial": "MATRINCHA TRANSMISSORA DE ENERGIA (TP NORTE) S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 5898,
+        "similaridade": 0.964
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07799081000180",
+        "SigPessoa": "INTESA",
+        "NomRazaoSocial": "INTEGRACAO TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 5198,
+        "similaridade": 0.904
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "32801515000187",
+        "SigPessoa": "MATA VERDE",
+        "NomRazaoSocial": "MATA VERDE TRANSMISSORA DE ENERGIA LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 5893,
+        "similaridade": 0.881
+      }
+    ]
+  },
+  {
+    "tarefa": "T0459",
+    "objeto": "PETROBRAS - Petroleo Brasileiro S.A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33000167064347",
+        "SigPessoa": "PETROBRÁS",
+        "NomRazaoSocial": "PETROLEO BRASILEIRO S A PETROBRAS",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6816,
+        "similaridade": 0.938
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33000167000101",
+        "SigPessoa": "PETROBRÁS",
+        "NomRazaoSocial": "PETROLEO BRASILEIRO S A PETROBRAS",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6823,
+        "similaridade": 0.938
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33000167008862",
+        "SigPessoa": "PETROBRÁS",
+        "NomRazaoSocial": "PETROLEO BRASILEIRO S A PETROBRAS",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6820,
+        "similaridade": 0.938
+      }
+    ]
+  },
+  {
+    "tarefa": "T0460",
+    "objeto": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10242700000146",
+        "SigPessoa": "COQUEIROS",
+        "NomRazaoSocial": "COQUEIROS TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2865,
+        "similaridade": 0.969
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "65898270000107",
+        "SigPessoa": "COLIBRI SUL",
+        "NomRazaoSocial": "COLIBRI SUL TRANSMISSORA DE ENERGIA LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2315,
+        "similaridade": 0.884
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "66221889000145",
+        "SigPessoa": "COLIBRI D",
+        "NomRazaoSocial": "COLIBRI D TRANSMISSORA DE ENERGIA LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2313,
+        "similaridade": 0.853
+      }
+    ]
+  },
+  {
+    "tarefa": "T0461",
+    "objeto": "EOL ACARI - Central Eólica Acari Ltda",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18180415000150",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAL EOLICA CAMBOAS I LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1703,
+        "similaridade": 0.949
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "11345057000149",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAL EOLICA PAU BRANCO LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1751,
+        "similaridade": 0.943
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18180431000142",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAL EOLICA CAMBOAS II LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1704,
+        "similaridade": 0.943
+      }
+    ]
+  },
+  {
+    "tarefa": "T0462",
+    "objeto": "KLABIN - Klabin SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "89637490000145",
+        "SigPessoa": "",
+        "NomRazaoSocial": "KLABIN S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5509,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05867483000140",
+        "SigPessoa": "",
+        "NomRazaoSocial": "KLABIN CELULOSE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5508,
+        "similaridade": 0.863
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "52556578000122",
+        "SigPessoa": "",
+        "NomRazaoSocial": "ELGIN SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3379,
+        "similaridade": 0.78
+      }
+    ]
+  },
+  {
+    "tarefa": "T0470",
+    "objeto": "OMEGA EI 1 - OMEGA Energia e Implantação 1 SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42919165000101",
+        "SigPessoa": "",
+        "NomRazaoSocial": "OMEGA ENERGIA SOLAR SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6390,
+        "similaridade": 0.875
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12265122000199",
+        "SigPessoa": "",
+        "NomRazaoSocial": "OMEGA DESENVOLVIMENTO DE ENERGIA 1 S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6388,
+        "similaridade": 0.835
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "29055794000172",
+        "SigPessoa": "",
+        "NomRazaoSocial": "OMEGA GERACAO COMERCIALIZADORA DE ENERGIA LTDA .",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 6391,
+        "similaridade": 0.831
+      }
+    ]
+  },
+  {
+    "tarefa": "T0472",
+    "objeto": "Cemig",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04739936000190",
+        "SigPessoa": "PCH S/A",
+        "NomRazaoSocial": "CEMIG PCH S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1501,
+        "similaridade": 0.9
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05263973000137",
+        "SigPessoa": "Trading S.A.",
+        "NomRazaoSocial": "CEMIG TRADING S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 1504,
+        "similaridade": 0.871
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "24263183000104",
+        "SigPessoa": "Geração Sul",
+        "NomRazaoSocial": "CEMIG GERACAO SUL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1499,
+        "similaridade": 0.859
+      }
+    ]
+  },
+  {
+    "tarefa": "T0477",
+    "objeto": "PORTO ESTRELA - Consorcio AHE Porto Estrela",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02040998000183",
+        "SigPessoa": "Porto Estrela",
+        "NomRazaoSocial": "CONSORCIO UHE PORTO ESTRELA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2685,
+        "similaridade": 0.983
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10169212000150",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CONSORCIO HORIZONTE ASJA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2672,
+        "similaridade": 0.88
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "36282025000172",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CONSORCIO - MOHALLEM ENERGIA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2653,
+        "similaridade": 0.878
+      }
+    ]
+  },
+  {
+    "tarefa": "T0484",
+    "objeto": "VOTORANTIM CIMENTOS - Votorantim Cimentos Ltda.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "01637895000132",
+        "SigPessoa": "VCSA",
+        "NomRazaoSocial": "VOTORANTIM CIMENTOS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9956,
+        "similaridade": 0.963
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10656452000180",
+        "SigPessoa": "VCNNE",
+        "NomRazaoSocial": "VOTORANTIM CIMENTOS N/NE S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9955,
+        "similaridade": 0.938
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "96824594000124",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VOTORANTIM CIMENTOS BRASIL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9953,
+        "similaridade": 0.926
+      }
+    ]
+  },
+  {
+    "tarefa": "T0486",
+    "objeto": "STATE GRID - State Grid Brazil Holding Sa",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08573833000153",
+        "SigPessoa": "SKEB",
+        "NomRazaoSocial": "STATKRAFT ENERGIA DO BRASIL LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 8305,
+        "similaridade": 0.842
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "45566375000151",
+        "SigPessoa": "",
+        "NomRazaoSocial": "STARK ENERGY TRADING LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 8301,
+        "similaridade": 0.796
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "89488316000188",
+        "SigPessoa": "STAHL",
+        "NomRazaoSocial": "STAHL BRASIL SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8298,
+        "similaridade": 0.795
+      }
+    ]
+  },
+  {
+    "tarefa": "T0487",
+    "objeto": "CVER - Casa dos Ventos Energias Renováveis SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "45393518000170",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VENTOS DE SAO CESAR ENERGIAS RENOVAVEIS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9654,
+        "similaridade": 0.897
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10797893000100",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CAMPO DOS VENTOS IV ENERGIAS RENOVAVEIS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1225,
+        "similaridade": 0.878
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33933760000291",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CASA DOS VENTOS COMERCIALIZADORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 1328,
+        "similaridade": 0.874
+      }
+    ]
+  },
+  {
+    "tarefa": "T0488",
+    "objeto": "CARCARÁ II - Usina de Energia Eólica Carcará II S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15394399000100",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA DE ENERGIA EOLICA CARCARA II SPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9101,
+        "similaridade": 0.982
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14535594000140",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA DE ENERGIA EOLICA CARCARA I SPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9100,
+        "similaridade": 0.975
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15313271000174",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA DE ENERGIA EOLICA CAICARA I SPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9098,
+        "similaridade": 0.969
+      }
+    ]
+  },
+  {
+    "tarefa": "T0490",
+    "objeto": "OSLO I S/A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35637424000146",
+        "SigPessoa": "Oslo I",
+        "NomRazaoSocial": "OSLO I S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6431,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35636502000198",
+        "SigPessoa": "Oslo IV",
+        "NomRazaoSocial": "OSLO IV S/A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6434,
+        "similaridade": 0.975
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35654189000110",
+        "SigPessoa": "Oslo IX",
+        "NomRazaoSocial": "OSLO IX S/A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6435,
+        "similaridade": 0.975
+      }
+    ]
+  },
+  {
+    "tarefa": "T0492",
+    "objeto": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07779299000173",
+        "SigPessoa": "EDP GOIÁS",
+        "NomRazaoSocial": "EDP TRANSMISSAO GOIAS SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 3296,
+        "similaridade": 0.94
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "43076117000161",
+        "SigPessoa": "EDP NORTE",
+        "NomRazaoSocial": "EDP TRANSMISSAO NORTE S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 3302,
+        "similaridade": 0.912
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "27821748000101",
+        "SigPessoa": "TRANSMISSORA SP-MG",
+        "NomRazaoSocial": "TRANSMISSORA SP-MG S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 8714,
+        "similaridade": 0.912
+      }
+    ]
+  },
+  {
+    "tarefa": "T0493",
+    "objeto": "AES URUGUAIANA - AES Uruguaiana Ltda.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02289375000149",
+        "SigPessoa": "",
+        "NomRazaoSocial": "AES TRADING LTDA",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 97,
+        "similaridade": 0.82
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "08415816000198",
+        "SigPessoa": "",
+        "NomRazaoSocial": "USINA ARAGUARI LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9059,
+        "similaridade": 0.811
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "32917986000155",
+        "SigPessoa": "",
+        "NomRazaoSocial": "AGATA ENERGIA LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 111,
+        "similaridade": 0.804
+      }
+    ]
+  },
+  {
+    "tarefa": "T0501",
+    "objeto": "RIO ENERGY",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "20733525000143",
+        "SigPessoa": "Ritmo",
+        "NomRazaoSocial": "RITMO ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7385,
+        "similaridade": 0.856
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "16775973000132",
+        "SigPessoa": "",
+        "NomRazaoSocial": "RIO ENERGY COMERCIALIZADORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 7332,
+        "similaridade": 0.85
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18108847000150",
+        "SigPessoa": "",
+        "NomRazaoSocial": "RIO ENERGY DESENVOLVIMENTO DE RENOVAVEIS S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7333,
+        "similaridade": 0.847
+      }
+    ]
+  },
+  {
+    "tarefa": "T0508",
+    "objeto": "EOL BRITE - Central Eólica Brite Ltda",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "13104753000199",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAL EOLICA BENTEVI LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1679,
+        "similaridade": 0.956
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14031541000191",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAL EOLICA SANTA FE I LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1762,
+        "similaridade": 0.922
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "14570839000170",
+        "SigPessoa": "Teiú",
+        "NomRazaoSocial": "CENTRAL EOLICA TEIU S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1786,
+        "similaridade": 0.922
+      }
+    ]
+  },
+  {
+    "tarefa": "T0512",
+    "objeto": "EDF (Electricité de France)",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02871014000106",
+        "SigPessoa": "",
+        "NomRazaoSocial": "EXECUTIVE OFFICE CENTER",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4223,
+        "similaridade": 0.751
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "23758522000152",
+        "SigPessoa": "CELSE",
+        "NomRazaoSocial": "CELSE - CENTRAIS ELETRICAS DE SERGIPE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1482,
+        "similaridade": 0.708
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10941918000199",
+        "SigPessoa": "Cleder",
+        "NomRazaoSocial": "CLEDER WENSING BECKER & CIA LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2227,
+        "similaridade": 0.707
+      }
+    ]
+  },
+  {
+    "tarefa": "T0513",
+    "objeto": "EDP Brasil S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "03531387000109",
+        "SigPessoa": "",
+        "NomRazaoSocial": "HP 1 DO BRASIL S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5012,
+        "similaridade": 0.859
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "43076117000161",
+        "SigPessoa": "EDP NORTE",
+        "NomRazaoSocial": "EDP TRANSMISSAO NORTE S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 3302,
+        "similaridade": 0.824
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07779299000173",
+        "SigPessoa": "EDP GOIÁS",
+        "NomRazaoSocial": "EDP TRANSMISSAO GOIAS SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "1",
+        "linha": 3296,
+        "similaridade": 0.824
+      }
+    ]
+  },
+  {
+    "tarefa": "T0518",
+    "objeto": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "27960581000160",
+        "SigPessoa": "BRLIG",
+        "NomRazaoSocial": "BRLIG IMPLANTACAO DE SISTEMAS DE TRANSMISSAO ELETRICA SOCIEDADE DE PROPOSITO ESPECIFICO LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 1112,
+        "similaridade": 0.916
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "39580673000101",
+        "SigPessoa": "Jorge Augusto",
+        "NomRazaoSocial": "BRK AMBIENTAL - REGIAO METROPOLITANA DE MACEIO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1106,
+        "similaridade": 0.816
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "41706315000136",
+        "SigPessoa": "",
+        "NomRazaoSocial": "BRASOL SISTEMAS DE ENERGIA SOLAR 4 LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1040,
+        "similaridade": 0.798
+      }
+    ]
+  },
+  {
+    "tarefa": "T0519",
+    "objeto": "Vale",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33592510000588",
+        "SigPessoa": "Vale Energia",
+        "NomRazaoSocial": "VALE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9416,
+        "similaridade": 0.933
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33592510000154",
+        "SigPessoa": "VALE",
+        "NomRazaoSocial": "VALE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9415,
+        "similaridade": 0.933
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02207392000190",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VALE ENERGIA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 9412,
+        "similaridade": 0.862
+      }
+    ]
+  },
+  {
+    "tarefa": "T0520",
+    "objeto": "Lavras 1 Energias Renováveis S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35357719000169",
+        "SigPessoa": "",
+        "NomRazaoSocial": "LAVRAS 7 ENERGIAS RENOVAVEIS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5611,
+        "similaridade": 0.985
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35357729000102",
+        "SigPessoa": "",
+        "NomRazaoSocial": "LAVRAS 8 ENERGIAS RENOVAVEIS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5612,
+        "similaridade": 0.985
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "35306327000170",
+        "SigPessoa": "",
+        "NomRazaoSocial": "LAVRAS 6 ENERGIAS RENOVAVEIS S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5610,
+        "similaridade": 0.985
+      }
+    ]
+  },
+  {
+    "tarefa": "T0522",
+    "objeto": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12285462000181",
+        "SigPessoa": "ENCRUZO",
+        "NomRazaoSocial": "ENCRUZO NOVO TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 3451,
+        "similaridade": 0.971
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "10242700000146",
+        "SigPessoa": "COQUEIROS",
+        "NomRazaoSocial": "COQUEIROS TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2865,
+        "similaridade": 0.81
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "65898270000107",
+        "SigPessoa": "COLIBRI SUL",
+        "NomRazaoSocial": "COLIBRI SUL TRANSMISSORA DE ENERGIA LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 2315,
+        "similaridade": 0.807
+      }
+    ]
+  },
+  {
+    "tarefa": "T0525",
+    "objeto": "UHE SAO MANOEL - EMPRESA SÃO MANOEL SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18494537000110",
+        "SigPessoa": "EESM",
+        "NomRazaoSocial": "EMPRESA DE ENERGIA SAO MANOEL S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3414,
+        "similaridade": 0.878
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "27485069000109",
+        "SigPessoa": "ELFSM",
+        "NomRazaoSocial": "EMPRESA LUZ E FORCA SANTA MARIA S A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 3441,
+        "similaridade": 0.863
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "27352303000120",
+        "SigPessoa": "UHE São Simão",
+        "NomRazaoSocial": "UHE SAO SIMAO ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 8998,
+        "similaridade": 0.848
+      }
+    ]
+  },
+  {
+    "tarefa": "T0526",
+    "objeto": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05168582000133",
+        "SigPessoa": "",
+        "NomRazaoSocial": "DUKE ENERGY INTERNATIONAL BRASIL MARKETING, LTDA,",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 3217,
+        "similaridade": 0.869
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04610623000137",
+        "SigPessoa": "PCH SANTA LUZIA",
+        "NomRazaoSocial": "GERACAO DE ENERGIA SANTA LUZIA SPE S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4625,
+        "similaridade": 0.853
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "19931960000101",
+        "SigPessoa": "",
+        "NomRazaoSocial": "GERACAO SANTA CANDIDA II  S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4628,
+        "similaridade": 0.841
+      }
+    ]
+  },
+  {
+    "tarefa": "T0529",
+    "objeto": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "23520790000131",
+        "SigPessoa": "EQTLT",
+        "NomRazaoSocial": "EQUATORIAL TRANSMISSAO S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 4135,
+        "similaridade": 0.914
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "06272793000184",
+        "SigPessoa": "EQUATORIAL MA",
+        "NomRazaoSocial": "EQUATORIAL MARANHAO DISTRIBUIDORA DE ENERGIA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4131,
+        "similaridade": 0.872
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "01543032000104",
+        "SigPessoa": "EQUATORIAL GO",
+        "NomRazaoSocial": "EQUATORIAL GOIAS DISTRIBUIDORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 4130,
+        "similaridade": 0.866
+      }
+    ]
+  },
+  {
+    "tarefa": "T0530",
+    "objeto": "CVER",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "38505151000174",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CVW ENERGETICA LTDA.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2995,
+        "similaridade": 0.796
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05624544000148",
+        "SigPessoa": "Covó",
+        "NomRazaoSocial": "COVO ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2907,
+        "similaridade": 0.792
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02931702000114",
+        "SigPessoa": "CVE",
+        "NomRazaoSocial": "CVE - SOCIEDADE VALPARAISENSE DE ENERGIA LTDA.",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2994,
+        "similaridade": 0.791
+      }
+    ]
+  },
+  {
+    "tarefa": "T0532",
+    "objeto": "BOTUQUARA - Centrais Elétricas Botuquara Ltda.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04326452000119",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS PADOVANI LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1529,
+        "similaridade": 0.909
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18870007000120",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS TABUA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1605,
+        "similaridade": 0.902
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07530227000198",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS ELETRICAS FIGUEIRAO LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1527,
+        "similaridade": 0.901
+      }
+    ]
+  },
+  {
+    "tarefa": "T0535",
+    "objeto": "IMETAME - IMETAME ENERGIA LTDA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "00271847000100",
+        "SigPessoa": "",
+        "NomRazaoSocial": "IMETAME ENERGIA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5084,
+        "similaridade": 0.954
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "23857764000101",
+        "SigPessoa": "",
+        "NomRazaoSocial": "IMETAME TERMELETRICA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 5085,
+        "similaridade": 0.883
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05209046000139",
+        "SigPessoa": "",
+        "NomRazaoSocial": "RIMA ENERGETICA LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7275,
+        "similaridade": 0.863
+      }
+    ]
+  },
+  {
+    "tarefa": "T0538",
+    "objeto": "AES TIETÊ - AES Tietê S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02998609000127",
+        "SigPessoa": "CGEET",
+        "NomRazaoSocial": "AES TIETE S/A",
+        "IdcAtivo": "I",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 96,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04128563000110",
+        "SigPessoa": "",
+        "NomRazaoSocial": "AES TIETE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 95,
+        "similaridade": 0.898
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "03483361000124",
+        "SigPessoa": "AES",
+        "NomRazaoSocial": "AES SERVICOS TC LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 93,
+        "similaridade": 0.801
+      }
+    ]
+  },
+  {
+    "tarefa": "T0539",
+    "objeto": "OMEGA Energia e Implantação 1 SA.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42919165000101",
+        "SigPessoa": "",
+        "NomRazaoSocial": "OMEGA ENERGIA SOLAR SPE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6390,
+        "similaridade": 0.875
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "29055794000172",
+        "SigPessoa": "",
+        "NomRazaoSocial": "OMEGA GERACAO COMERCIALIZADORA DE ENERGIA LTDA .",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 6391,
+        "similaridade": 0.83
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12265122000199",
+        "SigPessoa": "",
+        "NomRazaoSocial": "OMEGA DESENVOLVIMENTO DE ENERGIA 1 S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 6388,
+        "similaridade": 0.823
+      }
+    ]
+  },
+  {
+    "tarefa": "T0540",
+    "objeto": "COTESA - COTESA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02271463000113",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CROMEX S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2963,
+        "similaridade": 0.838
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "85235430000145",
+        "SigPessoa": "MOVE ENERGIA",
+        "NomRazaoSocial": "COTESA COMERCIALIZADORA DE ENERGIA LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "1",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2900,
+        "similaridade": 0.834
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "50746577003300",
+        "SigPessoa": "",
+        "NomRazaoSocial": "COSAN S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 2891,
+        "similaridade": 0.829
+      }
+    ]
+  },
+  {
+    "tarefa": "T0544",
+    "objeto": "V SANTO AUGUSTO I - VENTOS DE SANTO AUGUSTO I ENERGIA RENOVÁVEIS S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "15674987000105",
+        "SigPessoa": "",
+        "NomRazaoSocial": "VENTOS DE SANTO AUGUSTO I ENERGIAS RENOVAVEIS S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9600,
+        "similaridade": 0.97
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17875427000136",
+        "SigPessoa": "VSA V",
+        "NomRazaoSocial": "VENTOS DE SANTO AUGUSTO V ENERGIAS RENOVAVEIS S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9604,
+        "similaridade": 0.965
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17875483000170",
+        "SigPessoa": "VSA III",
+        "NomRazaoSocial": "VENTOS DE SANTO AUGUSTO III ENERGIAS RENOVAVEIS S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9602,
+        "similaridade": 0.951
+      }
+    ]
+  },
+  {
+    "tarefa": "T0551",
+    "objeto": "FMT - Firmonópolis Transmissora S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "24253735000195",
+        "SigPessoa": "Firminópolis",
+        "NomRazaoSocial": "FIRMINOPOLIS TRANSMISSAO S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 4310,
+        "similaridade": 0.927
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "30499826000108",
+        "SigPessoa": "",
+        "NomRazaoSocial": "FMG EMPREENDIMENTOS HOSPITALARES S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4331,
+        "similaridade": 0.765
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "36785418000107",
+        "SigPessoa": "",
+        "NomRazaoSocial": "FIBRIA-MS CELULOSE SUL MATO-GROSSENSE LTDA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 4308,
+        "similaridade": 0.761
+      }
+    ]
+  },
+  {
+    "tarefa": "T0557",
+    "objeto": "RIO VERDE - Rio Verde Energia S/A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "04487510000196",
+        "SigPessoa": "",
+        "NomRazaoSocial": "RIO VERDE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7376,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "05252008000169",
+        "SigPessoa": "RIO VERDE",
+        "NomRazaoSocial": "RIO VERDE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 7377,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "02016439000138",
+        "SigPessoa": "RGE",
+        "NomRazaoSocial": "RIO GRANDE ENERGIA SA",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "1",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "0",
+        "linha": 7337,
+        "similaridade": 0.918
+      }
+    ]
+  },
+  {
+    "tarefa": "T0559",
+    "objeto": "UMBURANAS 1 - CENTRAIS EOLICAS UMBURANAS 1 S.A",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12047526000106",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS SERAIMA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1601,
+        "similaridade": 0.937
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "18870007000120",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS TABUA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1605,
+        "similaridade": 0.937
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "12048083000178",
+        "SigPessoa": "",
+        "NomRazaoSocial": "CENTRAIS EOLICAS BOTUQUARA S.A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 1546,
+        "similaridade": 0.93
+      }
+    ]
+  },
+  {
+    "tarefa": "T0560",
+    "objeto": "VALE S.A.",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33592510000588",
+        "SigPessoa": "Vale Energia",
+        "NomRazaoSocial": "VALE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9416,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "33592510000154",
+        "SigPessoa": "VALE",
+        "NomRazaoSocial": "VALE S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9415,
+        "similaridade": 1.0
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "42590364000119",
+        "SigPessoa": "VALESUL",
+        "NomRazaoSocial": "VALESUL ALUMINIO S A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "1",
+        "IdcTransmissao": "0",
+        "linha": 9421,
+        "similaridade": 0.871
+      }
+    ]
+  },
+  {
+    "tarefa": "T0565",
+    "objeto": "ATE VIII - ATE VIII TRANSMISSORA DE ENERGIA SA",
+    "candidatos": [
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "17330375000112",
+        "SigPessoa": "ATE XVIII",
+        "NomRazaoSocial": "ATE XVIII TRANSMISSORA DE ENERGIA S/A",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 600,
+        "similaridade": 0.992
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07002685000405",
+        "SigPessoa": "ATE III",
+        "NomRazaoSocial": "ATE III TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 595,
+        "similaridade": 0.992
+      },
+      {
+        "DatGeracaoConjuntoDados": "2026-11-01",
+        "NumCnpj": "07002685000154",
+        "SigPessoa": "ATE III",
+        "NomRazaoSocial": "ATE III TRANSMISSORA DE ENERGIA S.A.",
+        "IdcAtivo": "A",
+        "IdcComercializacao": "0",
+        "IdcDistribuicao": "0",
+        "IdcGeracao": "0",
+        "IdcTransmissao": "1",
+        "linha": 592,
+        "similaridade": 0.992
+      }
+    ]
+  }
+]

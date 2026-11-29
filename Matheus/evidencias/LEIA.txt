@@ -1,0 +1,1 @@
+Salve aqui originais em subpastas por tarefa; não sobrescreva evidências. Registre arquivo, SHA256 e localizador em evidencias.csv.

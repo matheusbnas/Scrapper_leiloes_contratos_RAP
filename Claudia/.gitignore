@@ -1,0 +1,7 @@
+# Dados brutos baixados dos portais (re-baixáveis; registrar só SHA256 no manifesto)
+polimero/
+siget/
+*.zip
+
+# Pasta administrativa (fica fora do repositório; ignorar caso apareça aqui)
+.admin/

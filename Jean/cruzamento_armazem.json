@@ -1,0 +1,2469 @@
+{
+  "T0369": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "TSBE - Transmissora Sul Brasileira de Energia S A",
+        "sigla_epe": "TSBE",
+        "razao_social_epe": "Transmissora Sul Brasileira de Energia S A",
+        "feicoes": 6,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0370": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BRENTECH - Brentech Energia SA",
+        "sigla_epe": "BRENTECH",
+        "razao_social_epe": "Brentech Energia SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0371": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EDP",
+        "sigla_epe": "EDP",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0373": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EKTT 12-A - EKTT 12-A SERVICOS DE TRANSMISSAO DE ENERGIA ELETRICA SPE S.A.",
+        "sigla_epe": "EKTT 12-A",
+        "razao_social_epe": "EKTT 12-A - EKTT 12-A SERVICOS DE TRANSMISSAO DE ENERGIA ELETRICA SPE S.A.",
+        "feicoes": 7,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0376": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "RIALMA II - RIALMA TRANSMISSORA DE ENERGIA II S.A.",
+        "sigla_epe": "RIALMA II",
+        "razao_social_epe": "RIALMA TRANSMISSORA DE ENERGIA II S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0380": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EOL MAR E TERRA - Eólica Mar e Terra Geração e Comercialização",
+        "sigla_epe": "EOL MAR E TERRA",
+        "razao_social_epe": "Eólica Mar e Terra Geração e Comercialização",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0381": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "AW1",
+        "sigla_epe": "AW1",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0385": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "FORMOSA - EÓLICA FORMOSA LTDA",
+        "sigla_epe": "FORMOSA",
+        "razao_social_epe": "EÓLICA FORMOSA LTDA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0387": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "NEW ENERGY - New Energy Options Ltda",
+        "sigla_epe": "NEW ENERGY",
+        "razao_social_epe": "New Energy Options Ltda",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0389": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "PTE - Paranaíba Trasnmissora de Energia S.A",
+        "sigla_epe": "PTE",
+        "razao_social_epe": "Paranaíba Trasnmissora de Energia S.A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0391": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CAIÇARA I - Usina de Energia Eólica Caiçara I SA",
+        "sigla_epe": "CAIÇARA I",
+        "razao_social_epe": "Usina de Energia Eólica Caiçara I SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0393": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:461",
+        "linha_epe": "LT 345 kV Lagos - Macaé Merchan, C1",
+        "tensao_kv": 345.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 33769,
+        "nome_lt_siget": "LT 345 kV MACAE MERCHAN /LAGOS RJ",
+        "km_epe": 20.021,
+        "km_siget": 20.5,
+        "extensao_confere": true,
+        "titular_cnpj": "31484507000191",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "23274194000119",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "062/2001; 013/2018",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 1124",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 461"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "013/2018",
+        "ide_ccd": 6754,
+        "titular_cnpj": "31484507000191",
+        "titular_sigla_aneel": "LAGOS",
+        "titular_id_agente_aneel": 11963,
+        "data_assinatura": "2018-09-21",
+        "data_termino": "2048-09-21",
+        "empreendimento": "- LT 345 kV Macaé-Lagos, C2, com 17 km; - SE 345/138 kV Lagos - (9+1Res) x 133 MVA; - Trechos de LT em 345 kV entre o seccionamento da LT 345 kV COMPERJ-Macaé e a SE Lagos, com 2 x 5 km.",
+        "ufs": "RJ",
+        "concessionaria_lista_aneel": "LAGOS - TRANSMISSORA LAGOS SPE S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 22.88,
+        "rap_siget_ativa_mm": 22.88,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 0,
+        "empreendimentos_siget": 0,
+        "grupo_controle": "Zopone",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 290
+      },
+      {
+        "contrato": "062/2001",
+        "ide_ccd": 6426,
+        "titular_cnpj": "00001180000126",
+        "titular_sigla_aneel": "AXIA",
+        "titular_id_agente_aneel": 407,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "RJ, SP, PR, MG, GO, TO, DF, ES, MT",
+        "concessionaria_lista_aneel": "AXIA - AXIA ENERGIA S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 7375.13,
+        "rap_siget_ativa_mm": 6927.17,
+        "rap_siget_prevista_mm": 447.96,
+        "atos_siget": 88,
+        "empreendimentos_siget": 255,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 52
+      }
+    ]
+  },
+  "T0395": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "VALE - Vale S.A.",
+        "sigla_epe": "VALE",
+        "razao_social_epe": "Vale S.A.",
+        "feicoes": 3,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0396": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:593",
+        "linha_epe": "LT 500 kV Milagres - Milagres II, C2",
+        "tensao_kv": 500.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 38094,
+        "nome_lt_siget": "LT 500 kV MILAGRES II /MILAGRES CE",
+        "km_epe": 4.279,
+        "km_siget": 4.46,
+        "extensao_confere": true,
+        "titular_cnpj": "09250729000190",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "09250729000190",
+        "titular_difere": false,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "002/2008; 061/2001",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 1251",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 593"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "002/2008",
+        "ide_ccd": 6467,
+        "titular_cnpj": "09250729000190",
+        "titular_sigla_aneel": "IRACEMA",
+        "titular_id_agente_aneel": 6624,
+        "data_assinatura": "2008-03-17",
+        "data_termino": "2038-03-17",
+        "empreendimento": "LT São João do Piauí - Milagres 500kV",
+        "ufs": "PI, CE",
+        "concessionaria_lista_aneel": "IRACEMA - IRACEMA TRANSMISSORA DE ENERGIA S. A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 51.16,
+        "rap_siget_ativa_mm": 51.16,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 2,
+        "empreendimentos_siget": 2,
+        "grupo_controle": "State Grid",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 73
+      },
+      {
+        "contrato": "061/2001",
+        "ide_ccd": 6427,
+        "titular_cnpj": "33541368000116",
+        "titular_sigla_aneel": "AXIA Nordeste",
+        "titular_id_agente_aneel": 48,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "PE, CE, SE, BA, AL, PI, MA, PB, RN",
+        "concessionaria_lista_aneel": "AXIA Nordeste - AXIA ENERGIA NORDESTE S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 4675.54,
+        "rap_siget_ativa_mm": 4437.12,
+        "rap_siget_prevista_mm": 238.42,
+        "atos_siget": 95,
+        "empreendimentos_siget": 267,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 53
+      }
+    ]
+  },
+  "T0397": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CDSA - Centrais Elétricas Cachoeira Dourada S/A",
+        "sigla_epe": "CDSA",
+        "razao_social_epe": "Centrais Elétricas Cachoeira Dourada S/A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0398": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CGT ELETROSUL - Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "sigla_epe": "CGT ELETROSUL",
+        "razao_social_epe": "Companhia de Geração e Transmissão de Energia Elétrica do Sul do Brasil",
+        "feicoes": 6,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0401": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "Celpa",
+        "sigla_epe": "Celpa",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0403": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EMAE",
+        "sigla_epe": "EMAE",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0405": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "RNEST - Refinaria Abreu e Lima SA RNEST",
+        "sigla_epe": "RNEST",
+        "razao_social_epe": "Refinaria Abreu e Lima SA RNEST",
+        "feicoes": 3,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0407": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "LINHA VERDE - Linha Verde Transmissora de Energia S.A",
+        "sigla_epe": "LINHA VERDE",
+        "razao_social_epe": "Linha Verde Transmissora de Energia S.A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0409": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "UNHA DANTA - CENTRAIS EOLICAS UNHA DANTA S.A",
+        "sigla_epe": "UNHA DANTA",
+        "razao_social_epe": "CENTRAIS EOLICAS UNHA DANTA S.A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0410": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ITAIPU - ITAIPU Binacional",
+        "sigla_epe": "ITAIPU",
+        "razao_social_epe": "ITAIPU Binacional",
+        "feicoes": 13,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0411": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CLWP EÓLICA I - CLWP EOLICA PARQUE I S.A.",
+        "sigla_epe": "CLWP EÓLICA I",
+        "razao_social_epe": "CLWP EOLICA PARQUE I S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0412": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ATEXVI - ATE XVI TRANSMISSORA DE ENERGIA SA",
+        "sigla_epe": "ATEXVI",
+        "razao_social_epe": "ATE XVI TRANSMISSORA DE ENERGIA SA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0415": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "FIBRAPLAC - Fibraplac Chapas de MDF Ltda",
+        "sigla_epe": "FIBRAPLAC",
+        "razao_social_epe": "Fibraplac Chapas de MDF Ltda",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0418": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BONS VENTOS - BONS VENTOS GERADORA DE ENERGIA S.A.",
+        "sigla_epe": "BONS VENTOS",
+        "razao_social_epe": "BONS VENTOS GERADORA DE ENERGIA S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0419": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "APERAM INOX AMÉRICA DO SUL S.A.",
+        "sigla_epe": "APERAM INOX AMÉRICA DO SUL S.A.",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0422": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "SUZANO - Suzano Papel e Celulose SA",
+        "sigla_epe": "SUZANO",
+        "razao_social_epe": "Suzano Papel e Celulose SA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0423": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ATE II - ATE II TRANSMISSORA DE ENERGIA S.A",
+        "sigla_epe": "ATE II",
+        "razao_social_epe": "ATE II TRANSMISSORA DE ENERGIA S.A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0424": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "SIIF - Siif Enèrgies do Brasil Ltda",
+        "sigla_epe": "SIIF",
+        "razao_social_epe": "Siif Enèrgies do Brasil Ltda",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0425": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CIEN - Companhia de Interconexão Energética",
+        "sigla_epe": "CIEN",
+        "razao_social_epe": "Companhia de Interconexão Energética",
+        "feicoes": 4,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0426": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "Votorantim CimentosVOTORANTIM CIMENTOS - Votorantim Cimentos Ltda.",
+        "sigla_epe": "Votorantim CimentosVOTORANTIM CIMENTOS",
+        "razao_social_epe": "Votorantim Cimentos Ltda.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0427": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CEMIG - Companhia Energética de Minas Gerais",
+        "sigla_epe": "CEMIG",
+        "razao_social_epe": "Companhia Energética de Minas Gerais",
+        "feicoes": 28,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0429": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ATE IV - ATE IV - SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "sigla_epe": "ATE IV",
+        "razao_social_epe": "SAO MATEUS TRANSMISSORA DE ENERGIA S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0432": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EOL MORRÃO - Centrais Elétricas Morrão SA",
+        "sigla_epe": "EOL MORRÃO",
+        "razao_social_epe": "Centrais Elétricas Morrão SA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0433": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:1581",
+        "linha_epe": "LT 230 kV Samuel - Ariquemes, C1",
+        "tensao_kv": 230.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 3589,
+        "nome_lt_siget": "LT 230 kV SAMUEL /ARIQUEMES RO",
+        "km_epe": 151.611,
+        "km_siget": 153.0,
+        "extensao_confere": true,
+        "titular_cnpj": "08583456000133",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "00357038000116",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "001/2007; 021/2009; 049/2017",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 36",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 1581"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "001/2007",
+        "ide_ccd": 6386,
+        "titular_cnpj": "08583456000133",
+        "titular_sigla_aneel": "JTE",
+        "titular_id_agente_aneel": 6248,
+        "data_assinatura": "2007-04-20",
+        "data_termino": "2037-04-20",
+        "empreendimento": "LT Jauru - Vilhena LT Vilhena - Pimenta Bueno LT Pimenta Bueno - Ji-Paraná LT Ji-Paraná LT Ariquemes - Samuel 230kV",
+        "ufs": "MT, RO",
+        "concessionaria_lista_aneel": "JTE - JAURU TRANSMISSORA DE ENERGIA S A",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 80.13,
+        "rap_siget_ativa_mm": 80.13,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 1,
+        "empreendimentos_siget": 1,
+        "grupo_controle": "Celeo Redes",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 12
+      },
+      {
+        "contrato": "021/2009",
+        "ide_ccd": 6509,
+        "titular_cnpj": "00357038000116",
+        "titular_sigla_aneel": "AXIA Norte",
+        "titular_id_agente_aneel": 372,
+        "data_assinatura": "2009-11-19",
+        "data_termino": "2039-11-19",
+        "empreendimento": "LT Jauru - Vilhena - Pimenta Bueno - Ji-Paraná - Ariquemes - Samuel - Porto Velho - C3 - 230kV",
+        "ufs": "MT, RO",
+        "concessionaria_lista_aneel": "AXIA Norte - AXIA ENERGIA NORTE S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 110.2,
+        "rap_siget_ativa_mm": 110.2,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 1,
+        "empreendimentos_siget": 1,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 111
+      },
+      {
+        "contrato": "049/2017",
+        "ide_ccd": 6719,
+        "titular_cnpj": "27847022000148",
+        "titular_sigla_aneel": "ARGO III",
+        "titular_id_agente_aneel": 11399,
+        "data_assinatura": "2017-08-11",
+        "data_termino": "2047-08-11",
+        "empreendimento": "LT 230 kV Samuel - Ariquemes C4, com 145 km; LT 230 kV Ariquemes - Ji-Paraná C4, com 165 km; SE Ji-Paraná - Compensador Síncrono (-90/+150) Mvar; SE Ariquemes - Compensador Síncrono (-90/+150) Mvar; SE 230/138 kV Jaru - (3 + 1 R) x 16,67 MVA; SE 230/69 kV Coletora Porto Velho - (novo pátio 69 kV) - 1 x 100 MVA",
+        "ufs": "RO",
+        "concessionaria_lista_aneel": "ARGO III - ARGO III TRANSMISSÃO DE ENERGIA S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 114.55,
+        "rap_siget_ativa_mm": 114.55,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 0,
+        "empreendimentos_siget": 0,
+        "grupo_controle": "Argo (Red Eléctrica / GEB)",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T1",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 266
+      }
+    ]
+  },
+  "T0435": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "SÃO ROQUE",
+        "sigla_epe": "SÃO ROQUE",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0437": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "TSLE - TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "sigla_epe": "TSLE",
+        "razao_social_epe": "TRANSMISSORA SUL LITORÂNEA DE ENERGIA S.A.",
+        "feicoes": 5,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0438": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BRASVENTOS EOLO - Brasventos Eolo Gerador de Energia S.A",
+        "sigla_epe": "BRASVENTOS EOLO",
+        "razao_social_epe": "Brasventos Eolo Gerador de Energia S.A",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0439": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "LINHA VERDE - Linha Verde Transmissora de Energia S.A.",
+        "sigla_epe": "LINHA VERDE",
+        "razao_social_epe": "Linha Verde Transmissora de Energia S.A.",
+        "feicoes": 5,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0440": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BAGUARI I GERAÇÃO",
+        "sigla_epe": "BAGUARI I GERAÇÃO",
+        "razao_social_epe": null,
+        "feicoes": 4,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0441": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CPFL TRA MORRO AGUDO - CPFL TRANSMISSÃO MORRO AGUDO SA",
+        "sigla_epe": "CPFL TRA MORRO AGUDO",
+        "razao_social_epe": "CPFL TRANSMISSÃO MORRO AGUDO SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0442": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ETN - EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "sigla_epe": "ETN",
+        "razao_social_epe": "EXTREMOZ TRANSMISSORA DO NORDESTE",
+        "feicoes": 7,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0443": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "GELG Geração e Transmissão S/A - CELG GT",
+        "sigla_epe": "GELG Geração e Transmissão S/A",
+        "razao_social_epe": "CELG GT",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0444": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ATEXVII - ATE XVII TRANSMISSORA DE ENERGIA SA",
+        "sigla_epe": "ATEXVII",
+        "razao_social_epe": "ATE XVII TRANSMISSORA DE ENERGIA SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0446": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CSA - Thyssenkrupp CSA Siderurgica do Atlântico",
+        "sigla_epe": "CSA",
+        "razao_social_epe": "Thyssenkrupp CSA Siderurgica do Atlântico",
+        "feicoes": 3,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0447": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CANDEIAS - CANDEIAS ENERGIA S.A.",
+        "sigla_epe": "CANDEIAS",
+        "razao_social_epe": "CANDEIAS ENERGIA S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0448": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CPFL PIRACICABA - CPFL TRANSMISSÃO PIRACICABA SA",
+        "sigla_epe": "CPFL PIRACICABA",
+        "razao_social_epe": "CPFL TRANSMISSÃO PIRACICABA SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0450": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "NEO - NEOENERGIA OPERAÇÃO E MANUTENÇÃO S.A.",
+        "sigla_epe": "NEO",
+        "razao_social_epe": "NEOENERGIA OPERAÇÃO E MANUTENÇÃO S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0451": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ELETROBRAS - Centrais Elétricas Brasileiras S/A",
+        "sigla_epe": "ELETROBRAS",
+        "razao_social_epe": "Centrais Elétricas Brasileiras S/A",
+        "feicoes": 3,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0452": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ECE PARTICIPAÇÕES - ECE PARTICIPAÇÕES SA",
+        "sigla_epe": "ECE PARTICIPAÇÕES",
+        "razao_social_epe": "ECE PARTICIPAÇÕES SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0454": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "GUILMAN/AMORI - Consórcio GUILMAN/AMORIM",
+        "sigla_epe": "GUILMAN/AMORI",
+        "razao_social_epe": "Consórcio GUILMAN/AMORIM",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0455": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "MGE TRA - MGE TRANSMISSO SA",
+        "sigla_epe": "MGE TRA",
+        "razao_social_epe": "MGE TRANSMISSO SA",
+        "feicoes": 5,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0456": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "MATRINCHA - MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "sigla_epe": "MATRINCHA",
+        "razao_social_epe": "MATRINCHA TRANSMISSORA DE ENERGIA S A",
+        "feicoes": 10,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0459": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "PETROBRAS - Petroleo Brasileiro S.A",
+        "sigla_epe": "PETROBRAS",
+        "razao_social_epe": "Petroleo Brasileiro S.A",
+        "feicoes": 17,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0460": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "COQUEIROS TRA - COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "sigla_epe": "COQUEIROS TRA",
+        "razao_social_epe": "COQUEIROS TRANSMISSORA DE ENRGIA LTDA",
+        "feicoes": 4,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0461": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EOL ACARI - Central Eólica Acari Ltda",
+        "sigla_epe": "EOL ACARI",
+        "razao_social_epe": "Central Eólica Acari Ltda",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0462": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "KLABIN - Klabin SA",
+        "sigla_epe": "KLABIN",
+        "razao_social_epe": "Klabin SA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0463": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:2060",
+        "linha_epe": "LT 230 kV Itabira 2 - Itabira 5, C1",
+        "tensao_kv": 230.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 29865,
+        "nome_lt_siget": "LT 230 kV ITABIRA 5 /ITABIRA 2 MG",
+        "km_epe": 17.568,
+        "km_siget": 18.32,
+        "extensao_confere": true,
+        "titular_cnpj": "08580534000146",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "06981176000158",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "004/2007; 006/1997",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 1050",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 2060"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "004/2007",
+        "ide_ccd": 6383,
+        "titular_cnpj": "08580534000146",
+        "titular_sigla_aneel": "IE MINAS GERAIS",
+        "titular_id_agente_aneel": 6245,
+        "data_assinatura": "2007-04-20",
+        "data_termino": "2037-04-20",
+        "empreendimento": "LT Neves 1 - Mesquita",
+        "ufs": "MG",
+        "concessionaria_lista_aneel": "IE MINAS GERAIS - INTERLIGACAO ELETRICA DE MINAS GERAIS S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 16.16,
+        "rap_siget_ativa_mm": 16.16,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 0,
+        "empreendimentos_siget": 0,
+        "grupo_controle": "ISA Energia (CTEEP)",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": "Eletrobras / AXIA 21.63%",
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 9
+      },
+      {
+        "contrato": "006/1997",
+        "ide_ccd": 6443,
+        "titular_cnpj": "06981176000158",
+        "titular_sigla_aneel": "CEMIG-GT",
+        "titular_id_agente_aneel": 4951,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "MG",
+        "concessionaria_lista_aneel": "CEMIG-GT - CEMIG Geração e Transmissão S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 1416.85,
+        "rap_siget_ativa_mm": 1265.81,
+        "rap_siget_prevista_mm": 151.04,
+        "atos_siget": 54,
+        "empreendimentos_siget": 137,
+        "grupo_controle": "Cemig",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 68
+      }
+    ]
+  },
+  "T0464": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "TDG DELMIRO GOUVEIA - TDG TRANSMISSORA DELMIRO GOUVEIA SA",
+        "sigla_epe": "TDG DELMIRO GOUVEIA",
+        "razao_social_epe": "TDG TRANSMISSORA DELMIRO GOUVEIA SA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0466": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "GERDAU SA - Gerdau Acos Longos SA",
+        "sigla_epe": "GERDAU SA",
+        "razao_social_epe": "Gerdau Acos Longos SA",
+        "feicoes": 4,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0470": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "OMEGA EI 1 - OMEGA Energia e Implantação 1 SA",
+        "sigla_epe": "OMEGA EI 1",
+        "razao_social_epe": "OMEGA Energia e Implantação 1 SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0471": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ENEL GREEN POWER BRASIL PARTICIPAÇÕES LTDA",
+        "sigla_epe": "ENEL GREEN POWER BRASIL PARTICIPAÇÕES LTDA",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0472": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "Cemig",
+        "sigla_epe": "Cemig",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0477": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "PORTO ESTRELA - Consorcio AHE Porto Estrela",
+        "sigla_epe": "PORTO ESTRELA",
+        "razao_social_epe": "Consorcio AHE Porto Estrela",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0482": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ACAUA ENERGIA - ACAUA ENERGIA S/A",
+        "sigla_epe": "ACAUA ENERGIA",
+        "razao_social_epe": "ACAUA ENERGIA S/A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0484": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "VOTORANTIM CIMENTOS - Votorantim Cimentos Ltda.",
+        "sigla_epe": "VOTORANTIM CIMENTOS",
+        "razao_social_epe": "Votorantim Cimentos Ltda.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0485": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "Multiner S.A.",
+        "sigla_epe": "Multiner S.A.",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0486": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "STATE GRID - State Grid Brazil Holding Sa",
+        "sigla_epe": "STATE GRID",
+        "razao_social_epe": "State Grid Brazil Holding Sa",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0487": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CVER - Casa dos Ventos Energias Renováveis SA",
+        "sigla_epe": "CVER",
+        "razao_social_epe": "Casa dos Ventos Energias Renováveis SA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0488": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CARCARÁ II - Usina de Energia Eólica Carcará II S.A.",
+        "sigla_epe": "CARCARÁ II",
+        "razao_social_epe": "Usina de Energia Eólica Carcará II S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0490": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "OSLO I S/A",
+        "sigla_epe": "OSLO I S/A",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0492": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+        "sigla_epe": "EDP SP-MG",
+        "razao_social_epe": "EDP SP-MG - EDP TRANSMISSAO SP-MG S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0493": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "AES URUGUAIANA - AES Uruguaiana Ltda.",
+        "sigla_epe": "AES URUGUAIANA",
+        "razao_social_epe": "AES Uruguaiana Ltda.",
+        "feicoes": 3,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0495": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ALIANÇA - ALIANÇA GERAÇÃO DE ENERGIA S.A.",
+        "sigla_epe": "ALIANÇA",
+        "razao_social_epe": "ALIANÇA GERAÇÃO DE ENERGIA S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "conflito",
+        "evidencia": "SIGET sigla ALIANÇA (linha 273)",
+        "cnpjs_ambiguos": "sigla_siget:27831352000145; razao_polimero:12009135000105",
+        "metodos_discordantes": "razao_polimero:12009135000105"
+      }
+    ]
+  },
+  "T0501": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "RIO ENERGY",
+        "sigla_epe": "RIO ENERGY",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0503": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:1302",
+        "linha_epe": "LT 345 kV Betim 6 - Neves 1, C1",
+        "tensao_kv": 345.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 29826,
+        "nome_lt_siget": "LT 345 kV BETIM 6 /NEVES 1 MG",
+        "km_epe": 18.91,
+        "km_siget": 18.92,
+        "extensao_confere": true,
+        "titular_cnpj": "00001180000126",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "06981176000158",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "062/2001; 006/1997",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 1051",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 1302"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "006/1997",
+        "ide_ccd": 6443,
+        "titular_cnpj": "06981176000158",
+        "titular_sigla_aneel": "CEMIG-GT",
+        "titular_id_agente_aneel": 4951,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "MG",
+        "concessionaria_lista_aneel": "CEMIG-GT - CEMIG Geração e Transmissão S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 1416.85,
+        "rap_siget_ativa_mm": 1265.81,
+        "rap_siget_prevista_mm": 151.04,
+        "atos_siget": 54,
+        "empreendimentos_siget": 137,
+        "grupo_controle": "Cemig",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 68
+      },
+      {
+        "contrato": "062/2001",
+        "ide_ccd": 6426,
+        "titular_cnpj": "00001180000126",
+        "titular_sigla_aneel": "AXIA",
+        "titular_id_agente_aneel": 407,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "RJ, SP, PR, MG, GO, TO, DF, ES, MT",
+        "concessionaria_lista_aneel": "AXIA - AXIA ENERGIA S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 7375.13,
+        "rap_siget_ativa_mm": 6927.17,
+        "rap_siget_prevista_mm": 447.96,
+        "atos_siget": 88,
+        "empreendimentos_siget": 255,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 52
+      }
+    ]
+  },
+  "T0504": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:896",
+        "linha_epe": "LT 230 kV Açu II - Açu III, C1",
+        "tensao_kv": 230.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 24846,
+        "nome_lt_siget": "LT 230 kV ACU III /ACU II RN",
+        "km_epe": 15.153,
+        "km_siget": 15.2,
+        "extensao_confere": true,
+        "titular_cnpj": "07859971000130",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "33541368000116",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "061/2001; 087/2002",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 682",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 896"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "061/2001",
+        "ide_ccd": 6427,
+        "titular_cnpj": "33541368000116",
+        "titular_sigla_aneel": "AXIA Nordeste",
+        "titular_id_agente_aneel": 48,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "PE, CE, SE, BA, AL, PI, MA, PB, RN",
+        "concessionaria_lista_aneel": "AXIA Nordeste - AXIA ENERGIA NORDESTE S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 4675.54,
+        "rap_siget_ativa_mm": 4437.12,
+        "rap_siget_prevista_mm": 238.42,
+        "atos_siget": 95,
+        "empreendimentos_siget": 267,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 53
+      },
+      {
+        "contrato": "087/2002",
+        "ide_ccd": 6413,
+        "titular_cnpj": "07859971000130",
+        "titular_sigla_aneel": "TAESA",
+        "titular_id_agente_aneel": 7130,
+        "data_assinatura": "2002-12-11",
+        "data_termino": "2032-12-11",
+        "empreendimento": "LT Paraíso - Açu",
+        "ufs": "RN",
+        "concessionaria_lista_aneel": "TAESA - TRANSMISSORA ALIANCA DE ENERGIA ELETRICA S/A",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 27.46,
+        "rap_siget_ativa_mm": 27.46,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 2,
+        "empreendimentos_siget": 2,
+        "grupo_controle": "TAESA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": true,
+        "nome_comercial_taesa": "PATESA",
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 39
+      }
+    ]
+  },
+  "T0507": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:678",
+        "linha_epe": "LT 230 kV Porto Velho - Abunã, C1",
+        "tensao_kv": 230.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 21994,
+        "nome_lt_siget": "LT 230 kV ABUNA /PORTO VELHO RO",
+        "km_epe": 188.497,
+        "km_siget": 188.0,
+        "extensao_confere": true,
+        "titular_cnpj": "00357038000116",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "00357038000116",
+        "titular_difere": false,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "002/2023; 022/2009",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 378",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 678"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "002/2023",
+        "ide_ccd": 6842,
+        "titular_cnpj": "49537506000123",
+        "titular_sigla_aneel": "EDP NORTE 2",
+        "titular_id_agente_aneel": 18831,
+        "data_assinatura": "2023-03-30",
+        "data_termino": "2053-03-30",
+        "empreendimento": "LT 230kV Porto Velho - Abunã, CS, C3",
+        "ufs": "RO",
+        "concessionaria_lista_aneel": "EDP NORTE 2 - EDP TRANSMISSÃO NORTE 2 S.A",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 29.81,
+        "rap_siget_ativa_mm": 29.81,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 0,
+        "empreendimentos_siget": 0,
+        "grupo_controle": "EDP",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 358
+      },
+      {
+        "contrato": "022/2009",
+        "ide_ccd": 6510,
+        "titular_cnpj": "00357038000116",
+        "titular_sigla_aneel": "AXIA Norte",
+        "titular_id_agente_aneel": 372,
+        "data_assinatura": "2009-11-19",
+        "data_termino": "2039-11-19",
+        "empreendimento": "LT Porto Velho - Abunã - Rio Branco - C2 - 230kV",
+        "ufs": "RO, AC",
+        "concessionaria_lista_aneel": "AXIA Norte - AXIA ENERGIA NORTE S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 60.92,
+        "rap_siget_ativa_mm": 60.92,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 0,
+        "empreendimentos_siget": 0,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 112
+      }
+    ]
+  },
+  "T0508": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EOL BRITE - Central Eólica Brite Ltda",
+        "sigla_epe": "EOL BRITE",
+        "razao_social_epe": "Central Eólica Brite Ltda",
+        "feicoes": 3,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0509": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CLWP EÓLICA I - CLWP EOLICA PARQUE I S.A",
+        "sigla_epe": "CLWP EÓLICA I",
+        "razao_social_epe": "CLWP EOLICA PARQUE I S.A",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0512": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EDF (Electricité de France)",
+        "sigla_epe": "EDF (Electricité de France)",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0513": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EDP Brasil S.A.",
+        "sigla_epe": "EDP Brasil S.A.",
+        "razao_social_epe": null,
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0514": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "TERMOAÇU - Termoaçú S. A.",
+        "sigla_epe": "TERMOAÇU",
+        "razao_social_epe": "Termoaçú S. A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0515": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:963",
+        "linha_epe": "LT 230 kV Ji-Paraná - Pimenta Bueno, C1",
+        "tensao_kv": 230.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 3574,
+        "nome_lt_siget": "LT 230 kV JI-PARANA /PIMENTA BUENO RO",
+        "km_epe": 117.843,
+        "km_siget": 118.0,
+        "extensao_confere": true,
+        "titular_cnpj": "08583456000133",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "00357038000116",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "001/2007; 021/2009",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 34",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 963"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "001/2007",
+        "ide_ccd": 6386,
+        "titular_cnpj": "08583456000133",
+        "titular_sigla_aneel": "JTE",
+        "titular_id_agente_aneel": 6248,
+        "data_assinatura": "2007-04-20",
+        "data_termino": "2037-04-20",
+        "empreendimento": "LT Jauru - Vilhena LT Vilhena - Pimenta Bueno LT Pimenta Bueno - Ji-Paraná LT Ji-Paraná LT Ariquemes - Samuel 230kV",
+        "ufs": "MT, RO",
+        "concessionaria_lista_aneel": "JTE - JAURU TRANSMISSORA DE ENERGIA S A",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 80.13,
+        "rap_siget_ativa_mm": 80.13,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 1,
+        "empreendimentos_siget": 1,
+        "grupo_controle": "Celeo Redes",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 12
+      },
+      {
+        "contrato": "021/2009",
+        "ide_ccd": 6509,
+        "titular_cnpj": "00357038000116",
+        "titular_sigla_aneel": "AXIA Norte",
+        "titular_id_agente_aneel": 372,
+        "data_assinatura": "2009-11-19",
+        "data_termino": "2039-11-19",
+        "empreendimento": "LT Jauru - Vilhena - Pimenta Bueno - Ji-Paraná - Ariquemes - Samuel - Porto Velho - C3 - 230kV",
+        "ufs": "MT, RO",
+        "concessionaria_lista_aneel": "AXIA Norte - AXIA ENERGIA NORTE S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 110.2,
+        "rap_siget_ativa_mm": 110.2,
+        "rap_siget_prevista_mm": null,
+        "atos_siget": 1,
+        "empreendimentos_siget": 1,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 111
+      }
+    ]
+  },
+  "T0518": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+        "sigla_epe": "BRLIG Implantação de Sistemas de Transmissão Elétrica",
+        "razao_social_epe": null,
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0519": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "Vale",
+        "sigla_epe": "Vale",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0520": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "Lavras 1 Energias Renováveis S.A.",
+        "sigla_epe": "Lavras 1 Energias Renováveis S.A.",
+        "razao_social_epe": null,
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0522": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ENCRUZO NOVO - ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+        "sigla_epe": "ENCRUZO NOVO",
+        "razao_social_epe": "ENCRUZO NOVO TRANSMISSORA DE ENRGIA LTDA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0525": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "UHE SAO MANOEL - EMPRESA SÃO MANOEL SA",
+        "sigla_epe": "UHE SAO MANOEL",
+        "razao_social_epe": "EMPRESA SÃO MANOEL SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0526": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "DUKE ENERGY - Duke Energy Internacional - Geração Paranapanema",
+        "sigla_epe": "DUKE ENERGY",
+        "razao_social_epe": "Geração Paranapanema",
+        "feicoes": 5,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0529": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "EQUATORIAL 8 - EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "sigla_epe": "EQUATORIAL 8",
+        "razao_social_epe": "EQUATORIAL TRANSMISSORA DE ENERGIA 8 SPE",
+        "feicoes": 4,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0530": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CVER",
+        "sigla_epe": "CVER",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0532": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BOTUQUARA - Centrais Elétricas Botuquara Ltda.",
+        "sigla_epe": "BOTUQUARA",
+        "razao_social_epe": "Centrais Elétricas Botuquara Ltda.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0533": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:2057",
+        "linha_epe": "LT 440 kV Bom Jardim - Fernão Dias, C1",
+        "tensao_kv": 440.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 27410,
+        "nome_lt_siget": "LT 440 kV BOM JARDIM /FERNAO DIAS SP",
+        "km_epe": 57.866,
+        "km_siget": 57.91,
+        "extensao_confere": true,
+        "titular_cnpj": "00001180000126",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "02998611000104",
+        "titular_difere": true,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "062/2001; 059/2001",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 1711",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 2057"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "059/2001",
+        "ide_ccd": 6429,
+        "titular_cnpj": "02998611000104",
+        "titular_sigla_aneel": "ISA ENERGIA BRASIL",
+        "titular_id_agente_aneel": 68,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "SP",
+        "concessionaria_lista_aneel": "ISA ENERGIA BRASIL - ISA ENERGIA BRASIL S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 4545.03,
+        "rap_siget_ativa_mm": 3807.79,
+        "rap_siget_prevista_mm": 737.24,
+        "atos_siget": 123,
+        "empreendimentos_siget": 425,
+        "grupo_controle": "ISA Energia (CTEEP)",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": "Eletrobras / AXIA 21.63%",
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 55
+      },
+      {
+        "contrato": "062/2001",
+        "ide_ccd": 6426,
+        "titular_cnpj": "00001180000126",
+        "titular_sigla_aneel": "AXIA",
+        "titular_id_agente_aneel": 407,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "RJ, SP, PR, MG, GO, TO, DF, ES, MT",
+        "concessionaria_lista_aneel": "AXIA - AXIA ENERGIA S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 7375.13,
+        "rap_siget_ativa_mm": 6927.17,
+        "rap_siget_prevista_mm": 447.96,
+        "atos_siget": 88,
+        "empreendimentos_siget": 255,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 52
+      }
+    ]
+  },
+  "T0535": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "IMETAME - IMETAME ENERGIA LTDA",
+        "sigla_epe": "IMETAME",
+        "razao_social_epe": "IMETAME ENERGIA LTDA",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0538": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "AES TIETÊ - AES Tietê S.A.",
+        "sigla_epe": "AES TIETÊ",
+        "razao_social_epe": "AES Tietê S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0539": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "OMEGA Energia e Implantação 1 SA.",
+        "sigla_epe": "OMEGA Energia e Implantação 1 SA.",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0540": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "COTESA - COTESA",
+        "sigla_epe": "COTESA",
+        "razao_social_epe": "COTESA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0543": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "CERRO CHATO 1 - EOLICA CERRO CHATO I S.A.",
+        "sigla_epe": "CERRO CHATO 1",
+        "razao_social_epe": "EOLICA CERRO CHATO I S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0544": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "V SANTO AUGUSTO I - VENTOS DE SANTO AUGUSTO I ENERGIA RENOVÁVEIS S.A.",
+        "sigla_epe": "V SANTO AUGUSTO I",
+        "razao_social_epe": "VENTOS DE SANTO AUGUSTO I ENERGIA RENOVÁVEIS S.A.",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0550": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "LTT - LT Triângulo S.A.",
+        "sigla_epe": "LTT",
+        "razao_social_epe": "LT Triângulo S.A.",
+        "feicoes": 7,
+        "cnpj": null,
+        "metodo_identidade": "conflito",
+        "evidencia": "Listagem ANEEL: concessionária \"LT TRIANGULO S A\" do contrato 004/2006 (titular no SIGET)",
+        "cnpjs_ambiguos": "razao_listagem_aneel:31001230000107; razao_polimero:07272615000116",
+        "metodos_discordantes": "razao_polimero:07272615000116"
+      }
+    ]
+  },
+  "T0551": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "FMT - Firmonópolis Transmissora S.A.",
+        "sigla_epe": "FMT",
+        "razao_social_epe": "Firmonópolis Transmissora S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0553": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "BSE - Baixada Santista Energia S.A.",
+        "sigla_epe": "BSE",
+        "razao_social_epe": "Baixada Santista Energia S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0554": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "UNHA DANTA - CENTRAIS EOLICAS UNHA DANTA S.A.",
+        "sigla_epe": "UNHA DANTA",
+        "razao_social_epe": "CENTRAIS EOLICAS UNHA DANTA S.A.",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0555": {
+    "registros": [
+      {
+        "linha_id": "EPE_WEBMAP:existente:2070",
+        "linha_epe": "LT 230 kV Maringá - Sarandi, C1",
+        "tensao_kv": 230.0,
+        "contrato": null,
+        "forca": "ambiguo",
+        "ide_mdl": 2953,
+        "nome_lt_siget": "LT 230 kV MARINGA /SARANDI PR",
+        "km_epe": 18.18,
+        "km_siget": 18.18,
+        "extensao_confere": true,
+        "titular_cnpj": "04370282000170",
+        "titular_sigla_aneel": null,
+        "grupo_titular": null,
+        "cnpj_epe": "04370282000170",
+        "titular_difere": false,
+        "contrato_assinatura": null,
+        "contrato_termino": null,
+        "contrato_empreendimento": null,
+        "concessao_taesa": null,
+        "rap_contrato_mm": null,
+        "lote_chave": null,
+        "leilao_codigo": null,
+        "data_leilao": null,
+        "vencedor_lote": null,
+        "rap_vencedora_lote_brl": null,
+        "base_evidencia_lote": null,
+        "documento_lote": null,
+        "contratos_possiveis": "060/2001; 057/2001",
+        "evidencia_curadoria": null,
+        "arquivo_siget": "Agentes/Dados Coletados/Coleta_ONS_Aneel/ANEEL/ckan/sistema-de-gestao-da-transmissao-siget/siget-contrato-modulolinhatransmissao-subestacaoorigem-subestacaodestino.csv",
+        "localizador_siget": "linha 1670",
+        "localizador_epe": "Linhas_de_Transmissão_-_Base_Existente.shp, feição 2070"
+      }
+    ],
+    "contratos": [
+      {
+        "contrato": "057/2001",
+        "ide_ccd": 6431,
+        "titular_cnpj": "02016507000169",
+        "titular_sigla_aneel": "AXIA Sul",
+        "titular_id_agente_aneel": 97,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "SC, MS, PR, RS, SP",
+        "concessionaria_lista_aneel": "AXIA Sul - AXIA ENERGIA SUL S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 1357.3,
+        "rap_siget_ativa_mm": 1293.36,
+        "rap_siget_prevista_mm": 63.94,
+        "atos_siget": 58,
+        "empreendimentos_siget": 144,
+        "grupo_controle": "Eletrobras / AXIA",
+        "papel_controle": "controlada",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 57
+      },
+      {
+        "contrato": "060/2001",
+        "ide_ccd": 6428,
+        "titular_cnpj": "04370282000170",
+        "titular_sigla_aneel": "COPEL-GT",
+        "titular_id_agente_aneel": 6491,
+        "data_assinatura": "2013-01-01",
+        "data_termino": "2043-01-01",
+        "empreendimento": "Diversos Empreendimentos (Ver Anexos ao Contrato)",
+        "ufs": "PR",
+        "concessionaria_lista_aneel": "COPEL-GT - Copel Geração E Transmissão S.A.",
+        "rap_ciclo": "2027-2028",
+        "rap_siget_mm": 792.61,
+        "rap_siget_ativa_mm": 729.91,
+        "rap_siget_prevista_mm": 62.7,
+        "atos_siget": 39,
+        "empreendimentos_siget": 91,
+        "grupo_controle": "Copel",
+        "papel_controle": "holding_do_grupo",
+        "participacoes_nao_controladoras": null,
+        "controladores_finais_sem_grupo": null,
+        "declaracao_polimero": "2026T2",
+        "eh_concessao_taesa": false,
+        "nome_comercial_taesa": null,
+        "fonte_id": "SIGET_CONTRATO_AGENTE",
+        "siget_linha": 54
+      }
+    ]
+  },
+  "T0557": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "RIO VERDE - Rio Verde Energia S/A",
+        "sigla_epe": "RIO VERDE",
+        "razao_social_epe": "Rio Verde Energia S/A",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "ambiguo",
+        "evidencia": "Polímero: agente declarado como \"RIO VERDE ENERGIA S.A.\"; Polímero: agente declarado como \"RIO VERDE ENERGIA S/A\"",
+        "cnpjs_ambiguos": "05252008000169; 04487510000196",
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0559": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "UMBURANAS 1 - CENTRAIS EOLICAS UMBURANAS 1 S.A",
+        "sigla_epe": "UMBURANAS 1",
+        "razao_social_epe": "CENTRAIS EOLICAS UMBURANAS 1 S.A",
+        "feicoes": 2,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0560": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "VALE S.A.",
+        "sigla_epe": "VALE S.A.",
+        "razao_social_epe": null,
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  },
+  "T0565": {
+    "identidade_atual": [
+      {
+        "concessionaria_epe": "ATE VIII - ATE VIII TRANSMISSORA DE ENERGIA SA",
+        "sigla_epe": "ATE VIII",
+        "razao_social_epe": "ATE VIII TRANSMISSORA DE ENERGIA SA",
+        "feicoes": 1,
+        "cnpj": null,
+        "metodo_identidade": "sem_identidade",
+        "evidencia": null,
+        "cnpjs_ambiguos": null,
+        "metodos_discordantes": null
+      }
+    ]
+  }
+}

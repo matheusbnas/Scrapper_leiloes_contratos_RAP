@@ -1,0 +1,13 @@
+
+    
+    
+    
+    create table "armazem_validacao"."referencia"."ref_epe_concessionarias" (concessionaria_epe varchar,cnpj varchar,justificativa varchar)
+  ;
+    -- dbt seed --
+    
+          COPY "armazem_validacao"."referencia"."ref_epe_concessionarias" FROM 'D:\Desenvolvindo\TAESA\Desenvolvimento\Agentes\taesa-inteligencia-mercado\transformacao\seeds\ref_epe_concessionarias.csv' (FORMAT CSV, HEADER TRUE, DELIMITER ',')
+        
+
+;
+  
